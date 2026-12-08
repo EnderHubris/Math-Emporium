@@ -4,5 +4,5 @@ import { defineConfig } from 'vite'
 // https://vite.dev/config/
 export default defineConfig({
   plugins: [react()],
-  base: '/math-emporium/'
+  base: process.env.BASE_PATH ?? '/math-emporium/'
 })
