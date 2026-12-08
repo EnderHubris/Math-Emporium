@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { Link } from "react-router-dom";
 import { WiDaySunny, WiMoonAltWaningCrescent4 } from "react-icons/wi";
 
 import { TOPICS } from "../types/Topics";
@@ -17,19 +18,17 @@ export default function Navbar() {
     const closeNavbar = () => setExpanded(false);
 
     const toggleTheme = () => {
-        setTheme((current) => current === "dark" ? "light" : "dark");
+        setTheme((current) => (current === "dark" ? "light" : "dark"));
     };
 
     useEffect(() => {
-        // modify bootstrap
         document.documentElement.setAttribute("data-bs-theme", theme);
-        document.documentElement.setAttribute("data-theme", theme);
-
+        document.documentElement.setAttribute("data-theme", theme); // keep only if your own CSS uses it
         localStorage.setItem("theme", theme);
     }, [theme]);
 
     return (
-        <nav className={`navbar navbar-expand-lg navbar-${theme} bg-${theme} shadow-sm`}>
+        <nav className="navbar navbar-expand-lg bg-body-tertiary shadow-sm">
             <div className="container">
                 {/* Mobile toggle */}
                 <button
@@ -45,45 +44,42 @@ export default function Navbar() {
 
                 {/* Navigation links */}
                 <div
-                    className={`collapse navbar-collapse ${
-                        expanded ? "show" : ""
-                    }`}
+                    className={`collapse navbar-collapse ${expanded ? "show" : ""}`}
                     id="navbarContent"
                 >
                     <ul className="navbar-nav me-auto mb-2 mb-lg-0">
                         <li className="nav-item">
-                            <a className="nav-link" href="/" onClick={closeNavbar}>
+                            <Link className="nav-link" to="/" onClick={closeNavbar}>
                                 Home
-                            </a>
+                            </Link>
                         </li>
 
                         <li className="nav-item">
-                            <a className="nav-link" href="#about" onClick={closeNavbar}>
+                            <Link className="nav-link" to="/about" onClick={closeNavbar}>
                                 About
-                            </a>
+                            </Link>
                         </li>
 
                         <li className="nav-item dropdown">
-                            <a
+                            <button
+                                type="button"
                                 className="nav-link dropdown-toggle"
-                                href="#topics"
-                                role="button"
                                 data-bs-toggle="dropdown"
                                 aria-expanded="false"
                             >
                                 Topics
-                            </a>
+                            </button>
 
                             <ul className="dropdown-menu">
                                 {TOPICS.map((topic) => (
                                     <li key={topic.query}>
-                                        <a
+                                        <Link
                                             className="dropdown-item"
-                                            href={`?topic=${topic.query}`}
+                                            to={`/?topic=${encodeURIComponent(topic.query)}`}
                                             onClick={closeNavbar}
                                         >
                                             {topic.name}
-                                        </a>
+                                        </Link>
                                     </li>
                                 ))}
                             </ul>
