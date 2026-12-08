@@ -9,6 +9,12 @@ In order to render the Mathematic visuals this project uses [Mafs](https://mafs.
 a set of opinionated React components for creating math visualizations. On top of utilizing `react-katex` for general
 expression/equation rendering.
 
+## Handling Dependencies
+```console
+bun add package
+bun add -d @types/package
+```
+
 ## Adding new Topics
 When adding new topics to this emporium developers need the following
 - Create a new topics TS file in `src/topics` i.e., `src/topics/group_theory.ts`

@@ -947,7 +947,7 @@ export default function FuncsAndGraphs() {
                                     <div className="card h-100 shadow-sm">
                                         <div className="card-body text-center">
                                             <h5 className="card-title">{func.name}</h5>
-                                            <InlineMath className="mb-2" math={func.equation} />
+                                            <InlineMath math={func.equation} />
 
                                             <Mafs
                                                 height={180}

@@ -2,6 +2,7 @@
  * This page is unused during compilation, it serves as a template to be used by developers
  */
 
+/*
 import { LaTeX, Mafs } from "mafs";
 import TableOfContents, { type TocItem } from "../../components/ToC";
 
@@ -49,3 +50,4 @@ export default function SectionName() {
         </>
     );
 }
+*/
