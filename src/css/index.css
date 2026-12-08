@@ -1,0 +1,8 @@
+[data-bs-theme="dark"]  .MafsView  { --mafs-bg: var(--bs-body-bg); --mafs-fg: #fff; }
+[data-bs-theme="light"] .MafsView  { --mafs-bg: #fff; --mafs-fg: #000; }
+
+.chevron { transition: transform 0.2s; }
+.collapsed > .chevron { transform: rotate(-90deg); }
+
+.collapsed > .when-open { display: none; }
+button:not(.collapsed) > .when-closed { display: none; }

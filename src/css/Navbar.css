@@ -1,0 +1,99 @@
+/* CSS variables */
+:root {
+    --toggle-width: 80px;
+    --toggle-slider-size: 32px;
+}
+
+/* Theme toggle container */
+.theme-toggle {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: space-between;
+
+    width: var(--toggle-width);
+    height: 32px;
+    padding: 0 7px;
+
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+
+    transition: background-color 0.3s ease;
+}
+
+/* Dark mode track */
+.theme-toggle.dark {
+    background-color: #343a40;
+}
+
+/* Light mode track */
+.theme-toggle.light {
+    background-color: #e9ecef;
+}
+
+/* Icons */
+.theme-toggle-icon {
+    z-index: 1;
+    font-size: 17px;
+    line-height: 1;
+    transition: color 0.3s ease;
+}
+
+.theme-toggle.dark .sun {
+    color: #adb5bd;
+}
+
+.theme-toggle.dark .moon {
+    color: #212529;
+}
+
+.theme-toggle.light .sun {
+    color: #212529;
+}
+
+.theme-toggle.light .moon {
+    color: #adb5bd;
+}
+
+/* Sliding pill */
+.theme-toggle-slider {
+    position: absolute;
+    top: 3px;
+    left: 3px;
+
+    width: 26px;
+    height: 26px;
+
+    border-radius: 50%;
+    background-color: #fff;
+
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.2);
+
+    transition: transform 0.3s ease;
+}
+
+/* Move slider to the right in dark mode */
+.theme-toggle.dark .theme-toggle-slider {
+    transform: translateX(
+        calc(var(--toggle-width) / 2 + var(--toggle-slider-size) / 2 - 8px)
+    );
+}
+
+.theme-toggle.light .theme-toggle-slider {
+    transform: translateX(0);
+}
+
+/* Keyboard accessibility */
+.theme-toggle:focus-visible {
+    outline: 2px solid var(--bs-primary);
+    outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .theme-toggle,
+    .theme-toggle-slider,
+    .theme-toggle-icon {
+        transition: none;
+    }
+}
