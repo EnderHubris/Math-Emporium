@@ -1,7 +1,7 @@
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 
 import Home from "./pages/Home";
-import About from "./pages/About";
+import Issues from "./pages/Issues";
 import NotFound from "./pages/NotFound";
 
 function App() {
@@ -9,7 +9,7 @@ function App() {
     <BrowserRouter basename={import.meta.env.BASE_URL}>
       <Routes>
         <Route path="/" element={<Home />} />
-        <Route path="/about" element={<About />} />
+        <Route path="/issues" element={<Issues />} />
         <Route path="*" element={<NotFound />} />
       </Routes>
     </BrowserRouter>
