@@ -54,12 +54,6 @@ export default function Navbar() {
                             </Link>
                         </li>
 
-                        <li className="nav-item">
-                            <Link className="nav-link" to="/about" onClick={closeNavbar}>
-                                About
-                            </Link>
-                        </li>
-
                         <li className="nav-item dropdown">
                             <button
                                 type="button"
@@ -83,6 +77,12 @@ export default function Navbar() {
                                     </li>
                                 ))}
                             </ul>
+                        </li>
+
+                        <li className="nav-item">
+                            <Link className="nav-link" to="/issues" onClick={closeNavbar}>
+                                Report Problem
+                            </Link>
                         </li>
                     </ul>
 
