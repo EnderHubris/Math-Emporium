@@ -47,6 +47,22 @@
     text-size-adjust: 100%;
     font-size: clamp(0.95rem, 3.8vw, 1.25rem);
     scrollbar-width: thin;
+
+    -webkit-overflow-scrolling: touch;
+    overscroll-behavior-x: contain;
+}
+
+/* Always-visible scrollbar (iOS Safari and Chrome) */
+.scroll-math::-webkit-scrollbar       { height: 6px; }
+.scroll-math::-webkit-scrollbar-track { background: var(--bs-tertiary-bg); border-radius: 3px; }
+.scroll-math::-webkit-scrollbar-thumb { background: var(--bs-secondary-color); border-radius: 3px; }
+
+/* Firefox Only */
+@supports not selector(::-webkit-scrollbar) {
+    .scroll-math {
+        scrollbar-width: thin;
+        scrollbar-color: var(--bs-secondary-color) var(--bs-tertiary-bg);
+    }
 }
 
 .scroll-math .katex {
