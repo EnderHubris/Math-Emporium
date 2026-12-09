@@ -1335,7 +1335,9 @@ export default function FuncsAndGraphs() {
                                 </li>
                                 <li>
                                     Solve for <InlineMath math="y" />:
-                                    <p className="text-center"><ScrollMath math="y=\frac{x-3}{2}" /></p>
+                                    <p className="text-center">
+                                        <ScrollMath math="x-3 = 2y \implies y=\frac{x-3}{2}" />
+                                    </p>
                                 </li>
                             </ol>
 
@@ -1563,20 +1565,16 @@ export default function FuncsAndGraphs() {
 
                             <ul>
                                 <li>
-                                    <InlineMath math="a \cdot f(x)" /> with <InlineMath math="|a|>1" />
-                                    stretches the graph vertically.
+                                    <InlineMath math="a \cdot f(x)" /> with <InlineMath math="|a|>1" /> stretches the graph vertically.
                                 </li>
                                 <li>
-                                    <InlineMath math="a \cdot f(x)" /> with <InlineMath math="0<|a|<1" />
-                                    compresses the graph vertically.
+                                    <InlineMath math="a \cdot f(x)" /> with <InlineMath math="0<|a|<1" /> compresses the graph vertically.
                                 </li>
                                 <li>
-                                    <InlineMath math="f(bx)" /> with <InlineMath math="|b|>1" />
-                                    compresses the graph horizontally.
+                                    <InlineMath math="f(bx)" /> with <InlineMath math="|b|>1" /> compresses the graph horizontally.
                                 </li>
                                 <li>
-                                    <InlineMath math="f(bx)" /> with <InlineMath math="0<|b|<1" />
-                                    stretches the graph horizontally.
+                                    <InlineMath math="f(bx)" /> with <InlineMath math="0<|b|<1" /> stretches the graph horizontally.
                                 </li>
                             </ul>
 
