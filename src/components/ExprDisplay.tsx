@@ -1,36 +1,28 @@
-import { LaTeX, Mafs, Text } from "mafs";
+import { BlockMath } from "react-katex";
 
 type DisplayProps = {
-    title: string,
-    expr: string,
-    description: string,
+    title: string;
+    expr: string;
+    description: string;
 };
-export default function ExpressionDisplay({title, expr, description} : DisplayProps) {
+
+export default function ExpressionDisplay({ title, expr, description }: DisplayProps) {
     return (
-        <>
-            <div className="mx-auto clearfix" style={{ maxWidth: 800 }}>
-                <div
-                    style={{
-                        float: "left",
-                        width: 500,
-                        height: 150,
-                        marginRight: 16,
-                        marginBottom: 8,
-                    }}
-                >
-                    <Mafs height={200} viewBox={{ x: [-3, 3], y: [-1.5, 1.5] }} zoom={false} pan={false}>
-                        <Text x={0} y={1.4} attach="s" size={20}>
-                            {title}
-                        </Text>
-
-                        <LaTeX at={[0, 0]} tex={expr} />
-                    </Mafs>
+        <div className="row g-3 align-items-center mx-auto" style={{ maxWidth: 800 }}>
+            <div className="col-12 col-md-7">
+                <div className="card text-center h-100">
+                    <div className="card-body">
+                        <h6 className="card-title mb-2">{title}</h6>
+                        <div className="expr-scroll">
+                            <BlockMath math={expr} />
+                        </div>
+                    </div>
                 </div>
-
-                <p>
-                    {description}
-                </p>
             </div>
-        </>
+
+            <div className="col-12 col-md-5">
+                <p className="mb-0">{description}</p>
+            </div>
+        </div>
     );
 }
