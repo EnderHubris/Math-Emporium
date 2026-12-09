@@ -3,10 +3,10 @@ import { InlineMath } from "react-katex";
 
 import TableOfContents, { type TocItem } from "../../components/ToC";
 import PracticeSection from "../../components/PracticeSection";
-import VLTRender from "../../components/VerticalLineTest";
-import ParametricCircle from "../../components/ParametricCircle";
-import ScrollMath from "../../components/ScrollMath";
-import BoxedMath from "../../components/BoxedMath";
+import VLTRender from "../../components/demos/VerticalLineTest";
+import ParametricCircle from "../../components/demos/ParametricCircle";
+import ScrollMath from "../../components/tex/ScrollMath";
+import BoxedMath from "../../components/tex/BoxedMath";
 
 const STEPS = Array.from({ length: 8 }, (_, i) => i - 4);
 function GreatestIntegerPlot() {

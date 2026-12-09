@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Mafs, Coordinates, Point, Line } from "mafs";
-import ScrollMath from "./ScrollMath";
+import ScrollMath from "../tex/ScrollMath";
 
 type Example = "number" | "2d" | "3d";
 

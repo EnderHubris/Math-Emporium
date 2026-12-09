@@ -3,11 +3,11 @@ import { InlineMath } from "react-katex";
 
 import TableOfContents, { type TocItem } from "../../components/ToC";
 import PracticeSection from "../../components/PracticeSection";
-import ExpressionDisplay from "../../components/ExprDisplay";
-import DistanceExamples from "../../components/DistanceExamples";
-import CrossRef from "../../components/CrossReference";
-import ScrollMath from "../../components/ScrollMath";
-import BoxedMath from "../../components/BoxedMath";
+import ExpressionDisplay from "../../components/tex/ExprDisplay";
+import DistanceExamples from "../../components/demos/DistanceExamples";
+import CrossRef from "../../components/demos/CrossReference";
+import ScrollMath from "../../components/tex/ScrollMath";
+import BoxedMath from "../../components/tex/BoxedMath";
 
 const TOC: TocItem[] = [
     { id: "section1", title: "Set Notation", subsections: [] },
