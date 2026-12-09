@@ -1484,10 +1484,13 @@ export default function Prerequisite() {
 
                         <h4>Addition & Subtraction of Complex Numbers</h4>
                         <div className="text-center my-3">
-                            <ScrollMath math="(a + bi) + (c + di) = a + bi + c + di = a + c + bi + di = \boxed{a + c + (b + d)i}" /> .
+                            <ScrollMath math="(a + bi) + (c + di) =" /><br />
+                            <ScrollMath math="a + bi + c + di = a + c + bi + di =" /><br />
+                            <ScrollMath math="a + c + bi + di =" /><br />
+                            <BoxedMath math="a + c + (b + d)i"/> .
                             <br />
                             <br />
-                            <ScrollMath math="(a + bi) - (c + di) = \boxed{(a - c) + (b - d)i}" /> .<br />
+                            <ScrollMath math="(a + bi) - (c + di) = (a - c) + (b - d)i" /> .
                         </div>
 
                         <h4>Product of Complex Numbers</h4>
@@ -1509,7 +1512,7 @@ export default function Prerequisite() {
                                 <InlineMath math="2(5 - i) + 3i(5 - i) =" /><br />
                                 <InlineMath math="10 - 2i + 15i - 3i^2 =" /><br />
                                 <InlineMath math="10 - 2i + 15i - 3(-1) =" /><br />
-                                <InlineMath math="\boxed{13 + 13i}" /><br />
+                                <BoxedMath math="13 + 13i"/>
                             </div>
                         </div>
 
@@ -1525,7 +1528,7 @@ export default function Prerequisite() {
                             </p>
 
                             <div className="text-center my-3">
-                                <InlineMath math="\displaystyle \frac{2}{3-i} \cdot \frac{3+i}{3+i} = \frac{6+2i}{(3-i)(3+i)}" /><br />
+                                <ScrollMath math="\displaystyle \frac{2}{3-i} \cdot \frac{3+i}{3+i} = \frac{6+2i}{(3-i)(3+i)}" /><br />
                                 <i>We do this because it is improper to have radicals or imaginary numbers in the denominator.</i>
                             </div>
 
@@ -1534,7 +1537,7 @@ export default function Prerequisite() {
                             </p>
 
                             <div className="text-center my-3">
-                                <InlineMath math="\displaystyle \frac{6+2i}{(3-i)(3+i)} = \frac{6+2i}{9 - i^2} = \frac{6+2i}{9 - (-1)} = \frac{6+2i}{10}" /><br />
+                                <ScrollMath math="\displaystyle \frac{6+2i}{(3-i)(3+i)} = \frac{6+2i}{9 - i^2} = \frac{6+2i}{9 - (-1)} = \frac{6+2i}{10}" display /><br />
                             </div>
                             
                             <p>
@@ -1542,7 +1545,10 @@ export default function Prerequisite() {
                             </p>
 
                             <div className="text-center my-3">
-                                <InlineMath math="\displaystyle \frac{6+2i}{10} = \frac{6}{10} + \frac{2i}{10} = \frac{3}{5} + \frac{i}{5} = \boxed{\frac{3}{5} + \frac{1}{5}i}" /><br />
+                                <InlineMath math="\displaystyle \frac{6+2i}{10} =" /><br /><br />
+                                <InlineMath math="\displaystyle \frac{6}{10} + \frac{2i}{10} =" /><br /><br />
+                                <InlineMath math="\displaystyle \frac{3}{5} + \frac{i}{5} =" /><br /><br />
+                                <BoxedMath math="\displaystyle \frac{3}{5} + \frac{1}{5}i"/><br /><br />
                                 <i>Remember we want to format the Complex Number in the form <InlineMath math="a + bi" /></i>
                             </div>
                         </div>
@@ -1584,7 +1590,7 @@ export default function Prerequisite() {
 
                             <h5>Example</h5>
                             <div className="text-center my-3">
-                                Find the solutions for <InlineMath math="\displaystyle x^2 + x + 1" />.
+                                Find the solutions for <ScrollMath math="x^2 + x + 1" />.
                             </div>
 
                             <p>
@@ -1612,8 +1618,8 @@ export default function Prerequisite() {
 
                             <div className="text-center my-3">
                                 <InlineMath math="\displaystyle \sqrt{-3} = \sqrt{-1} \cdot \sqrt{3} = i\sqrt{3}" /><br /><br />
-                                <InlineMath math="\displaystyle x = \frac{-1\pm\sqrt{-3}}{2} = \frac{-1}{2} \pm \frac{\sqrt{3}}{2}i" /><br /><br />
-                                <InlineMath math="\displaystyle \frac{-1}{2} \pm \frac{\sqrt{3}}{2}i \implies \text{ 2 Complex Solutions}" /><br /><br />
+                                <ScrollMath math="\displaystyle x = \frac{-1\pm\sqrt{-3}}{2} = \frac{-1}{2} \pm \frac{\sqrt{3}}{2}i" /><br /><br />
+                                <ScrollMath math="\displaystyle \frac{-1}{2} \pm \frac{\sqrt{3}}{2}i \implies \text{ 2 Complex Solutions}" /><br /><br />
                             </div>
                         </div>
 
