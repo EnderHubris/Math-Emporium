@@ -6,6 +6,8 @@ import PracticeSection from "../../components/PracticeSection";
 import ExpressionDisplay from "../../components/ExprDisplay";
 import DistanceExamples from "../../components/DistanceExamples";
 import CrossRef from "../../components/CrossReference";
+import ScrollMath from "../../components/ScrollMath";
+import BoxedMath from "../../components/BoxedMath";
 
 const TOC: TocItem[] = [
     { id: "section1", title: "Set Notation", subsections: [] },
@@ -87,11 +89,12 @@ export default function Prerequisite() {
                         `}
                     />
 
-                    <div className="d-flex flex-column gap-2">
-                        <div className="d-flex align-items-center justify-content-center gap-3">
-                            <div className="flex-grow-1" style={{ maxWidth: 450 }}>
+                    <div className="d-flex flex-column mt-3 gap-2">
+                        {/* Row 1: stacks on phones, side by side from md up */}
+                        <div className="d-flex flex-column flex-md-row align-items-center justify-content-center gap-2 gap-md-3">
+                            <div className="w-100" style={{ maxWidth: 450 }}>
                                 <Mafs
-                                    height={100}
+                                    height={90}
                                     viewBox={{ x: [-4, 5], y: [-1, 1] }}
                                     zoom={false}
                                     pan={false}
@@ -99,22 +102,27 @@ export default function Prerequisite() {
                                 >
                                     <Coordinates.Cartesian yAxis={false} subdivisions={1} />
 
-                                    {/* Interval line */}
-                                    <Line.Segment point1={[-2, 1]} point2={[3, 1]} color="#2563eb" />
+                                    {/* Interval line, sitting on the x-axis */}
+                                    <Line.Segment point1={[-2, 0]} point2={[3, 0]} color="#2563eb" />
 
                                     {/* Open endpoint at -2 */}
-                                    <Circle center={[-2, 1]} radius={0.12} color="#2563eb" fillOpacity={0} />
+                                    <Circle center={[-2, 0]} radius={0.12} color="#2563eb" fillOpacity={0} />
 
                                     {/* Closed endpoint at 3 */}
-                                    <Point x={3} y={1} color="#2563eb" />
+                                    <Point x={3} y={0} color="#2563eb" />
                                 </Mafs>
                             </div>
 
-                            <InlineMath math="(-2, 3] \implies -2 < x \leq 3" />
+                            {/* Scrolls sideways instead of overflowing on very narrow screens */}
+                            <div className="overflow-x-auto mw-100 text-center">
+                                <InlineMath math="(-2, 3] \implies -2 < x \leq 3" />
+                            </div>
                         </div>
 
-                        <p className="mx-5">
-                            This number-line depicts how we would visualize and graph the interval for {<InlineMath math="-2 < x \leq 3" />}.
+                        {/* Row 2: caption */}
+                        <p className="px-md-5 mb-0">
+                            This number-line depicts how we would visualize and graph the interval for{" "}
+                            <InlineMath math="-2 < x \leq 3" />.
                         </p>
                     </div>
 
@@ -139,13 +147,23 @@ export default function Prerequisite() {
 
                 <section id="section3">
                     <h2>Distance Formula</h2>
-                    <div className="mx-5">
-                        The distance formula is defined for many contexts
-                        
-                        <ul style={{"lineHeight": "1.8"}}>
-                            <li>Number Line - {<InlineMath math="|a - b| \text{ or } |b - a|" />}</li>
-                            <li>2D Cartesian Plane - {<InlineMath math="\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}" />}</li>
-                            <li>3D Cartesian Plane - {<InlineMath math="\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2 + (z_2 - z_1)^2}" />}</li>
+                    
+                    <div className="px-md-5">
+                        <p>The distance formula is defined for many contexts:</p>
+
+                        <ul style={{ lineHeight: 1.8 }}>
+                            <li>
+                                Number Line:{" "}
+                                <ScrollMath math={String.raw`|a - b| \text{ or } |b - a|`} />
+                            </li>
+                            <li>
+                                2D Cartesian Plane:{" "}
+                                <ScrollMath math={String.raw`\sqrt{\rule[-0.35em]{0pt}{1.15em} (x_2 - x_1)^2 + (y_2 - y_1)^2}`} />
+                            </li>
+                            <li>
+                                3D Cartesian Plane:{" "}
+                                <ScrollMath math={String.raw`\sqrt{\rule[-0.35em]{0pt}{1.15em} (x_2 - x_1)^2 + (y_2 - y_1)^2 + (z_2 - z_1)^2}`} />
+                            </li>
                         </ul>
 
                         <DistanceExamples />
@@ -167,29 +185,29 @@ export default function Prerequisite() {
                             // 2D Cartesian Plane
                             {
                                 prompt: <>Find the distance between <InlineMath math="A(1,2)" /> and <InlineMath math="B(4,6)" />.</>,
-                                solution: <InlineMath math="d=\sqrt{(4-1)^2+(6-2)^2}=\sqrt{9+16}=5 \text{ units}" />,
+                                solution: <ScrollMath math="d=\sqrt{(4-1)^2+(6-2)^2}=\sqrt{9+16}=5 \text{ units}" />,
                             },
                             {
                                 prompt: <>Find the distance between <InlineMath math="A(-2,3)" /> and <InlineMath math="B(4,-5)" />.</>,
-                                solution: <InlineMath math="d=\sqrt{(4+2)^2+(-5-3)^2}=\sqrt{36+64}=10 \text{ units}" />,
+                                solution: <ScrollMath math="d=\sqrt{(4+2)^2+(-5-3)^2}=\sqrt{36+64}=10 \text{ units}" />,
                             },
                             {
                                 prompt: <>Find the distance between <InlineMath math="A(0,0)" /> and <InlineMath math="B(5,12)" />.</>,
-                                solution: <InlineMath math="d=\sqrt{5^2+12^2}=\sqrt{169}=13 \text{ units}" />,
+                                solution: <ScrollMath math="d=\sqrt{5^2+12^2}=\sqrt{169}=13 \text{ units}" />,
                             },
 
                             // 3D Cartesian Plane
                             {
                                 prompt: <>Find the distance between <InlineMath math="A(0,0,0)" /> and <InlineMath math="B(2,3,6)" />.</>,
-                                solution: <InlineMath math="d=\sqrt{2^2+3^2+6^2}=\sqrt{49}=7 \text{ units}" />,
+                                solution: <ScrollMath math="d=\sqrt{2^2+3^2+6^2}=\sqrt{49}=7 \text{ units}" />,
                             },
                             {
                                 prompt: <>Find the distance between <InlineMath math="A(1,2,3)" /> and <InlineMath math="B(4,6,3)" />.</>,
-                                solution: <InlineMath math="d=\sqrt{(4-1)^2+(6-2)^2+(3-3)^2}=5 \text{ units}" />,
+                                solution: <ScrollMath math="d=\sqrt{(4-1)^2+(6-2)^2+(3-3)^2}=5 \text{ units}" />,
                             },
                             {
                                 prompt: <>Find the distance between <InlineMath math="A(-1,-2,-3)" /> and <InlineMath math="B(2,2,1)" />.</>,
-                                solution: <InlineMath math="d=\sqrt{3^2+4^2+4^2}=\sqrt{41} \text{ units}" />,
+                                solution: <ScrollMath math="d=\sqrt{3^2+4^2+4^2}=\sqrt{41} \text{ units}" />,
                             },
                         ]}
                     />
@@ -220,7 +238,7 @@ export default function Prerequisite() {
                         </p>
 
                         <div className="mx-auto" style={{ maxWidth: 500 }}>
-                            <Mafs height={250} viewBox={{ x: [-1, 5], y: [-1, 5] }}>
+                            <Mafs height={250} viewBox={{ x: [-1, 5], y: [-1, 5] }} pan={false}>
                                 <Coordinates.Cartesian />
 
                                 {/* Triangle */}
@@ -281,23 +299,23 @@ export default function Prerequisite() {
                             problems={[
                                 {
                                     prompt: <>A right triangle has legs of length <InlineMath math="6" /> and <InlineMath math="8" />. Find the hypotenuse.</>,
-                                    solution: <InlineMath math="c=\sqrt{6^2+8^2}=\sqrt{100}=10 \text{ units}" />,
+                                    solution: <ScrollMath math="c=\sqrt{6^2+8^2}=\sqrt{100}=10 \text{ units}" />,
                                 },
                                 {
                                     prompt: <>A right triangle has legs of length <InlineMath math="5" /> and <InlineMath math="12" />. Find the hypotenuse.</>,
-                                    solution: <InlineMath math="c=\sqrt{5^2+12^2}=\sqrt{169}=13 \text{ units}" />,
+                                    solution: <ScrollMath math="c=\sqrt{5^2+12^2}=\sqrt{169}=13 \text{ units}" />,
                                 },
                                 {
                                     prompt: <>A right triangle has a hypotenuse of <InlineMath math="10" /> and one leg of <InlineMath math="6" />. Find the missing leg.</>,
-                                    solution: <InlineMath math="a=\sqrt{10^2-6^2}=\sqrt{64}=8 \text{ units}" />,
+                                    solution: <ScrollMath math="a=\sqrt{10^2-6^2}=\sqrt{64}=8 \text{ units}" />,
                                 },
                                 {
                                     prompt: <>A right triangle has a hypotenuse of <InlineMath math="17" /> and one leg of <InlineMath math="8" />. Find the missing leg.</>,
-                                    solution: <InlineMath math="a=\sqrt{17^2-8^2}=\sqrt{225}=15 \text{ units}" />,
+                                    solution: <ScrollMath math="a=\sqrt{17^2-8^2}=\sqrt{225}=15 \text{ units}" />,
                                 },
                                 {
                                     prompt: <>A ladder is placed 5 feet away from a wall. The ladder reaches 12 feet up the wall. How long is the ladder?</>,
-                                    solution: <InlineMath math="c=\sqrt{5^2+12^2}=\sqrt{169}=13 \text{ feet}" />,
+                                    solution: <ScrollMath math="c=\sqrt{5^2+12^2}=\sqrt{169}=13 \text{ feet}" />,
                                 },
                             ]}
                         />
@@ -315,13 +333,13 @@ export default function Prerequisite() {
                         </p>
 
                         <div className="text-center my-4">
-                            <InlineMath math="M=\left(\frac{x_1+x_2}{2},\frac{y_1+y_2}{2}\right)" />
+                            <ScrollMath math="M=\left(\frac{x_1+x_2}{2},\frac{y_1+y_2}{2}\right)" display className="my-2" />
                         </div>
 
                         <h4>Understanding the Formula</h4>
                         <ul style={{ lineHeight: 1.8 }}>
-                            <li><InlineMath math="(x_1,y_1)" /> - Coordinates of the first point.</li>
-                            <li><InlineMath math="(x_2,y_2)" /> - Coordinates of the second point.</li>
+                            <li><ScrollMath math="(x_1,y_1)" display /> - Coordinates of the first point.</li>
+                            <li><ScrollMath math="(x_2,y_2)" display /> - Coordinates of the second point.</li>
                             <li><InlineMath math="M" /> - The midpoint between the two points.</li>
                         </ul>
 
@@ -332,11 +350,9 @@ export default function Prerequisite() {
                         </p>
 
                         <div className="text-center my-3">
-                            <InlineMath math="M=\left(\frac{2+6}{2},\frac{2+6}{2}\right)" />
-                            <br />
-                            <InlineMath math="M=\left(\frac{8}{2},\frac{8}{2}\right)" />
-                            <br />
-                            <InlineMath math="M=(4,4)" />
+                            <ScrollMath math="M=\left(\frac{2+6}{2},\frac{2+6}{2}\right)" display /><br />
+                            <ScrollMath math="M=\left(\frac{8}{2},\frac{8}{2}\right)" display /><br />
+                            <ScrollMath math="M=(4,4)" display />
                         </div>
 
                         <p>
@@ -345,7 +361,7 @@ export default function Prerequisite() {
 
                         <h4>Visual Example</h4>
                         <div className="mx-auto" style={{ maxWidth: 500 }}>
-                            <Mafs height={250} viewBox={{ x: [0, 8], y: [0, 8] }}>
+                            <Mafs height={250} viewBox={{ x: [0, 8], y: [0, 8] }} pan={false}>
                                 <Coordinates.Cartesian />
                                 <Line.Segment
                                     point1={[2, 2]}
@@ -370,23 +386,23 @@ export default function Prerequisite() {
                             problems={[
                                 {
                                     prompt: <>Find the midpoint between <InlineMath math="A(2,4)" /> and <InlineMath math="B(8,10)" />.</>,
-                                    solution: <InlineMath math="M=\left(\frac{2+8}{2},\frac{4+10}{2}\right)=(5,7)" />,
+                                    solution: <ScrollMath math="M=\left(\frac{2+8}{2},\frac{4+10}{2}\right)=(5,7)" />,
                                 },
                                 {
                                     prompt: <>Find the midpoint between <InlineMath math="A(-4,2)" /> and <InlineMath math="B(6,8)" />.</>,
-                                    solution: <InlineMath math="M=\left(\frac{-4+6}{2},\frac{2+8}{2}\right)=(1,5)" />,
+                                    solution: <ScrollMath math="M=\left(\frac{-4+6}{2},\frac{2+8}{2}\right)=(1,5)" />,
                                 },
                                 {
                                     prompt: <>Find the midpoint between <InlineMath math="A(-5,-3)" /> and <InlineMath math="B(3,7)" />.</>,
-                                    solution: <InlineMath math="M=\left(\frac{-5+3}{2},\frac{-3+7}{2}\right)=(-1,2)" />,
+                                    solution: <ScrollMath math="M=\left(\frac{-5+3}{2},\frac{-3+7}{2}\right)=(-1,2)" />,
                                 },
                                 {
                                     prompt: <>One endpoint is <InlineMath math="A(2,4)" /> and the midpoint is <InlineMath math="M(5,7)" />. Find the other endpoint.</>,
-                                    solution: <InlineMath math="B=(2(5)-2,2(7)-4)=(8,10)" />,
+                                    solution: <ScrollMath math="B=(2(5)-2,2(7)-4)=(8,10)" />,
                                 },
                                 {
                                     prompt: <>Find the midpoint between <InlineMath math="A(1,-6)" /> and <InlineMath math="B(9,2)" />.</>,
-                                    solution: <InlineMath math="M=\left(\frac{1+9}{2},\frac{-6+2}{2}\right)=(5,-2)" />,
+                                    solution: <ScrollMath math="M=\left(\frac{1+9}{2},\frac{-6+2}{2}\right)=(5,-2)" />,
                                 },
                             ]}
                         />
@@ -429,12 +445,12 @@ export default function Prerequisite() {
 
                         <p>
                             The equation of the circle is
-                            <InlineMath math="(x-2)^2+(y-3)^2=16" />.
+                            <ScrollMath math="(x-2)^2+(y-3)^2=16" />.
                         </p>
 
                         <h4>Visual Example</h4>
                         <div className="mx-auto" style={{ maxWidth: 500 }}>
-                            <Mafs height={300} viewBox={{ x: [-4, 8], y: [-3, 9] }}>
+                            <Mafs height={300} viewBox={{ x: [-4, 8], y: [-3, 9] }} pan={false}>
                                 <Coordinates.Cartesian />
                                 <Plot.Parametric
                                     xy={(t) => [
@@ -484,23 +500,23 @@ export default function Prerequisite() {
                             problems={[
                                 {
                                     prompt: <>Write the equation of a circle centered at <InlineMath math="(0,0)" /> with radius <InlineMath math="5" />.</>,
-                                    solution: <InlineMath math="x^2+y^2=25" />,
+                                    solution: <ScrollMath math="x^2+y^2=25" />,
                                 },
                                 {
                                     prompt: <>Write the equation of a circle centered at <InlineMath math="(3,4)" /> with radius <InlineMath math="2" />.</>,
-                                    solution: <InlineMath math="(x-3)^2+(y-4)^2=4" />,
+                                    solution: <ScrollMath math="(x-3)^2+(y-4)^2=4" />,
                                 },
                                 {
-                                    prompt: <>Find the center and radius of <InlineMath math="(x-5)^2+(y+2)^2=49" />.</>,
-                                    solution: <InlineMath math="\text{Center: }(5,-2),\quad r=7" />,
+                                    prompt: <>Find the center and radius of <ScrollMath math="(x-5)^2+(y+2)^2=49" />.</>,
+                                    solution: <ScrollMath math="\text{Center: }(5,-2),\quad r=7" />,
                                 },
                                 {
-                                    prompt: <>Find the center and radius of <InlineMath math="(x+4)^2+(y-6)^2=9" />.</>,
-                                    solution: <InlineMath math="\text{Center: }(-4,6),\quad r=3" />,
+                                    prompt: <>Find the center and radius of <ScrollMath math="(x+4)^2+(y-6)^2=9" />.</>,
+                                    solution: <ScrollMath math="\text{Center: }(-4,6),\quad r=3" />,
                                 },
                                 {
                                     prompt: <>A circle has center <InlineMath math="(-2,3)" /> and passes through <InlineMath math="(1,7)" />. Find its equation.</>,
-                                    solution: <InlineMath math="r=\sqrt{3^2+4^2}=5,\quad (x+2)^2+(y-3)^2=25" />,
+                                    solution: <ScrollMath math="r=\sqrt{3^2+4^2}=5,\quad (x+2)^2+(y-3)^2=25" />,
                                 },
                             ]}
                         />
@@ -567,7 +583,7 @@ export default function Prerequisite() {
 
                         <h4>Visual Example</h4>
                         <div className="mx-auto" style={{ maxWidth: 500 }}>
-                            <Mafs height={280} viewBox={{ x: [-5, 5], y: [-6, 7] }} preserveAspectRatio={false}>
+                            <Mafs height={280} viewBox={{ x: [-5, 5], y: [-6, 7] }} preserveAspectRatio={false} pan={false}>
                                 <Coordinates.Cartesian />
                                 <Plot.OfX
                                     y={(x) => 2 * x + 1}
@@ -705,7 +721,7 @@ export default function Prerequisite() {
                         </p>
 
                         <div className="mx-auto" style={{ maxWidth: 500 }}>
-                            <Mafs height={120} viewBox={{ x: [-5, 7], y: [-1, 1] }}>
+                            <Mafs height={120} viewBox={{ x: [-5, 7], y: [-1, 1] }} pan={false}>
                                 <Coordinates.Cartesian
                                     yAxis={false}
                                 />
@@ -792,7 +808,7 @@ export default function Prerequisite() {
                         <h4>Slope Formula</h4>
 
                         <div className="text-center my-4">
-                            <InlineMath math="m=\frac{y_2-y_1}{x_2-x_1}" />
+                            <ScrollMath math="m=\frac{y_2-y_1}{x_2-x_1}" display />
                         </div>
 
                         <p>
@@ -810,14 +826,13 @@ export default function Prerequisite() {
 
                         <h4>Example</h4>
                         <p>
-                            Find the slope between <InlineMath math="A(1,2)" />
-                            and <InlineMath math="B(4,8)" />.
+                            Find the slope between the points <InlineMath math="A(1,2)" /> and <InlineMath math="B(4,8)" />.
                         </p>
 
                         <div className="text-center my-3">
-                            <InlineMath math="m=\frac{8-2}{4-1}" />
+                            <ScrollMath math="m=\frac{8-2}{4-1}" display />
                             <br />
-                            <InlineMath math="m=\frac{6}{3}" />
+                            <ScrollMath math="m=\frac{6}{3}" display />
                             <br />
                             <InlineMath math="m=2" />
                         </div>
@@ -825,7 +840,7 @@ export default function Prerequisite() {
                         <h4>Visual Example</h4>
 
                         <div className="mx-auto" style={{ maxWidth: 500 }}>
-                            <Mafs height={280} viewBox={{ x: [-1, 6], y: [-1, 10] }}>
+                            <Mafs height={280} viewBox={{ x: [-1, 6], y: [-1, 10] }} pan={false} >
                                 <Coordinates.Cartesian />
 
                                 <Plot.OfX
@@ -859,7 +874,7 @@ export default function Prerequisite() {
                         <h4>Types of Slopes</h4>
 
                         <div className="mx-auto" style={{ maxWidth: 500 }}>
-                            <Mafs height={280} viewBox={{ x: [-5, 5], y: [-5, 5] }}>
+                            <Mafs height={280} viewBox={{ x: [-5, 5], y: [-5, 5] }} pan={false} >
                                 <Coordinates.Cartesian />
 
                                 <Plot.OfX
@@ -895,27 +910,27 @@ export default function Prerequisite() {
                             problems={[
                                 {
                                     prompt: <>Find the slope between <InlineMath math="A(1,2)" /> and <InlineMath math="B(3,6)" />.</>,
-                                    solution: <InlineMath math="m=\frac{6-2}{3-1}=\frac{4}{2}=2" />,
+                                    solution: <ScrollMath math="m=\frac{6-2}{3-1}=\frac{4}{2}=2" />,
                                 },
                                 {
                                     prompt: <>Find the slope between <InlineMath math="A(2,8)" /> and <InlineMath math="B(6,4)" />.</>,
-                                    solution: <InlineMath math="m=\frac{4-8}{6-2}=\frac{-4}{4}=-1" />,
+                                    solution: <ScrollMath math="m=\frac{4-8}{6-2}=\frac{-4}{4}=-1" />,
                                 },
                                 {
                                     prompt: <>Find the slope between <InlineMath math="A(-2,3)" /> and <InlineMath math="B(4,3)" />.</>,
-                                    solution: <InlineMath math="m=\frac{3-3}{4-(-2)}=0" />,
+                                    solution: <ScrollMath math="m=\frac{3-3}{4-(-2)}=0" />,
                                 },
                                 {
                                     prompt: <>Find the slope between <InlineMath math="A(5,1)" /> and <InlineMath math="B(5,9)" />.</>,
-                                    solution: <InlineMath math="m=\frac{9-1}{5-5}=\text{undefined}" />,
+                                    solution: <ScrollMath math="m=\frac{9-1}{5-5}=\text{undefined}" />,
                                 },
                                 {
                                     prompt: <>Find the slope between <InlineMath math="A(-3,-2)" /> and <InlineMath math="B(1,6)" />.</>,
-                                    solution: <InlineMath math="m=\frac{6-(-2)}{1-(-3)}=\frac{8}{4}=2" />,
+                                    solution: <ScrollMath math="m=\frac{6-(-2)}{1-(-3)}=\frac{8}{4}=2" />,
                                 },
                                 {
                                     prompt: <>A line has a slope of <InlineMath math="-3" /> and passes through <InlineMath math="(0,4)" />. Write its equation in slope-intercept form.</>,
-                                    solution: <InlineMath math="y=-3x+4" />,
+                                    solution: <ScrollMath math="y=-3x+4" />,
                                 },
                             ]}
                         />
@@ -968,12 +983,11 @@ export default function Prerequisite() {
                         </div>
 
                         <p>
-                            This parabola opens upward and has a vertex at
-                            <InlineMath math="(0,-4)" />.
+                            This parabola opens upward and has a vertex at <InlineMath math="(0,-4)" />.
                         </p>
 
                         <div className="mx-auto" style={{ maxWidth: 500 }}>
-                            <Mafs height={280} viewBox={{ x: [-5, 5], y: [-6, 8] }} preserveAspectRatio={false}>
+                            <Mafs height={280} viewBox={{ x: [-5, 5], y: [-6, 8] }} preserveAspectRatio={false} pan={false} >
                                 <Coordinates.Cartesian />
                                 <Plot.OfX
                                     y={(x) => x * x - 4}
@@ -1018,7 +1032,7 @@ export default function Prerequisite() {
                         </p>
 
                         <div className="text-center my-4">
-                            <InlineMath math="\displaystyle x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}" />
+                            <ScrollMath math="x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}" display className="my-2" />
                         </div>
 
                         <p id="discriminant-target">
@@ -1053,7 +1067,7 @@ export default function Prerequisite() {
                         <p>Substitute into the formula:</p>
 
                         <div className="text-center my-3">
-                            <InlineMath math="\displaystyle x=\frac{-2\pm\sqrt{2^2-4(1)(-8)}}{2(1)}" />
+                            <ScrollMath math="x=\frac{-2\pm\sqrt{2^2-4(1)(-8)}}{2(1)}" display className="my-2" />
                             <br />
                             <br />
                             <InlineMath math="\displaystyle x=\frac{-2\pm\sqrt{36}}{2}" />
@@ -1071,32 +1085,32 @@ export default function Prerequisite() {
                             id="quadratics-1"
                             problems={[
                                 {
-                                    prompt: <>Identify the vertex of <InlineMath math="y=(x-3)^2+2" />.</>,
+                                    prompt: <>Identify the vertex of <ScrollMath math="y=(x-3)^2+2" />.</>,
                                     solution: <InlineMath math="(3,2)" />,
                                 },
                                 {
-                                    prompt: <>Does <InlineMath math="y=-2x^2+3x+1" /> open upward or downward?</>,
+                                    prompt: <>Does <ScrollMath math="y=-2x^2+3x+1" /> open upward or downward?</>,
                                     solution: <>Downward, because <InlineMath math="a=-2<0" />.</>,
                                 },
                                 {
-                                    prompt: <>Find the roots of <InlineMath math="x^2-9=0" />.</>,
-                                    solution: <InlineMath math="(x-3)(x+3)=0,\quad x=\pm3" />,
+                                    prompt: <>Find the roots of <ScrollMath math="x^2-9=0" />.</>,
+                                    solution: <ScrollMath math="(x-3)(x+3)=0,\quad x=\pm3" />,
                                 },
                                 {
-                                    prompt: <>Factor and solve <InlineMath math="x^2+5x+6=0" />.</>,
-                                    solution: <InlineMath math="(x+2)(x+3)=0,\quad x=-2,-3" />,
+                                    prompt: <>Factor and solve <ScrollMath math="x^2+5x+6=0" />.</>,
+                                    solution: <ScrollMath math="(x+2)(x+3)=0,\quad x=-2,-3" />,
                                 },
                                 {
-                                    prompt: <>Solve using the quadratic formula: <InlineMath math="x^2-4x+3=0" />.</>,
-                                    solution: <InlineMath math="x=\frac{4\pm\sqrt{16-12}}{2}=3,1" />,
+                                    prompt: <>Solve using the quadratic formula: <ScrollMath math="x^2-4x+3=0" />.</>,
+                                    solution: <ScrollMath math="x=\frac{4\pm\sqrt{16-12}}{2}=3,1" />,
                                 },
                                 {
-                                    prompt: <>Find the discriminant of <InlineMath math="2x^2+4x+5=0" /> and determine the number of real roots.</>,
-                                    solution: <InlineMath math="\Delta=4^2-4(2)(5)=-24.\quad \text{No real roots.}" />,
+                                    prompt: <>Find the discriminant of <ScrollMath math="2x^2+4x+5=0" /> and determine the number of real roots.</>,
+                                    solution: <ScrollMath math="\Delta=4^2-4(2)(5)=-24.\quad \text{No real roots.}" />,
                                 },
                                 {
-                                    prompt: <>Find the axis of symmetry of <InlineMath math="y=x^2-6x+5" />.</>,
-                                    solution: <InlineMath math="x=\frac{-(-6)}{2(1)}=3" />,
+                                    prompt: <>Find the axis of symmetry of <ScrollMath math="y=x^2-6x+5" />.</>,
+                                    solution: <ScrollMath math="x=\frac{-(-6)}{2(1)}=3" />,
                                 },
                             ]}
                         />
@@ -1186,7 +1200,7 @@ export default function Prerequisite() {
                                 <li>
                                     <b>Solve using the Zero Product Property:</b> <InlineMath math="x + 2 = 0" /> or <InlineMath math="x + 3 = 0" />.
                                     <p>
-                                        Therefore, <InlineMath math="\boxed{x = -2, -3}" /> .
+                                        Therefore, <BoxedMath math={String.raw`x = -2,\ -3`} /> .
                                     </p>
                                 </li>
                             </ol>
@@ -1243,14 +1257,13 @@ export default function Prerequisite() {
                             <p>Set each factor equal to zero:</p>
 
                             <div className="text-center my-3">
-                                <InlineMath math="2x+1=0\quad\text{or}\quad x+3=0" />
+                                <ScrollMath math="2x+1=0\quad\text{or}\quad x+3=0" display />
                                 <br />
-                                <InlineMath math="x=-\frac{1}{2}\quad\text{or}\quad x=-3" />
+                                <ScrollMath math="x=-\frac{1}{2}\quad\text{or}\quad x=-3" display />
                             </div>
 
                             <p>
-                                The solutions are <InlineMath math="x=-\frac12" />
-                                and <InlineMath math="x=-3" />.
+                                The solutions are <InlineMath math="\displaystyle x=-\frac12" /> and <InlineMath math="x=-3" />.
                             </p>
 
                             <h5>Practice: Factoring</h5>
@@ -1259,24 +1272,24 @@ export default function Prerequisite() {
                                 id="quadratic-factoring-1"
                                 problems={[
                                     {
-                                        prompt: <>Solve by factoring: <InlineMath math="x^2+7x+12=0" /></>,
-                                        solution: <InlineMath math="(x+3)(x+4)=0,\quad x=-3,-4" />,
+                                        prompt: <>Solve by factoring: <ScrollMath math="x^2+7x+12=0" /></>,
+                                        solution: <ScrollMath math="(x+3)(x+4)=0,\quad x=-3,-4" />,
                                     },
                                     {
-                                        prompt: <>Solve by factoring: <InlineMath math="x^2-9=0" /></>,
-                                        solution: <InlineMath math="(x-3)(x+3)=0,\quad x=3,-3" />,
+                                        prompt: <>Solve by factoring: <ScrollMath math="x^2-9=0" /></>,
+                                        solution: <ScrollMath math="(x-3)(x+3)=0,\quad x=3,-3" />,
                                     },
                                     {
-                                        prompt: <>Solve by factoring: <InlineMath math="x^2-2x-15=0" /></>,
-                                        solution: <InlineMath math="(x-5)(x+3)=0,\quad x=5,-3" />,
+                                        prompt: <>Solve by factoring: <ScrollMath math="x^2-2x-15=0" /></>,
+                                        solution: <ScrollMath math="(x-5)(x+3)=0,\quad x=5,-3" />,
                                     },
                                     {
-                                        prompt: <>Solve by factoring: <InlineMath math="2x^2+9x+4=0" /></>,
-                                        solution: <InlineMath math="(2x+1)(x+4)=0,\quad x=-\frac12,-4" />,
+                                        prompt: <>Solve by factoring: <ScrollMath math="2x^2+9x+4=0" /></>,
+                                        solution: <ScrollMath math="(2x+1)(x+4)=0,\quad x=-\frac12,-4" />,
                                     },
                                     {
-                                        prompt: <>Solve by factoring: <InlineMath math="3x^2-12x=0" /></>,
-                                        solution: <InlineMath math="3x(x-4)=0,\quad x=0,4" />,
+                                        prompt: <>Solve by factoring: <ScrollMath math="3x^2-12x=0" /></>,
+                                        solution: <ScrollMath math="3x(x-4)=0,\quad x=0,4" />,
                                     },
                                 ]}
                             />
@@ -1296,7 +1309,7 @@ export default function Prerequisite() {
                             </p>
 
                             <div className="text-center my-3">
-                                <InlineMath math="x^2 + bx + (\frac{b}{2})^2 = c + (\frac{b}{2})^2" />
+                                <ScrollMath math="x^2 + bx + \left(\frac{b}{2}\right)^2 = c + \left(\frac{b}{2}\right)^2" display />
                                 <p>Keep in mind that the following must always be true: <InlineMath math="a=1"/></p>
                             </div>
 
@@ -1334,7 +1347,7 @@ export default function Prerequisite() {
                             </p>
 
                             <div className="text-center my-3">
-                                <InlineMath math="\left(\frac{6}{2}\right)^2=9" />
+                                <InlineMath math="\displaystyle \left(\frac{6}{2}\right)^2=9" />
                             </div>
 
                             <p>Add 9 to both sides and factor the Left-Hand-Side:</p>
@@ -1385,7 +1398,7 @@ export default function Prerequisite() {
                             <p>Take half of 4 and square it:</p>
 
                             <div className="text-center my-3">
-                                <InlineMath math="\left(\frac{4}{2}\right)^2=4" />
+                                <InlineMath math="\displaystyle \left(\frac{4}{2}\right)^2=4" />
                             </div>
 
                             <p>Add 4 to both sides and factor the Left-Hand-Side:</p>
@@ -1414,24 +1427,24 @@ export default function Prerequisite() {
                                 id="quadratic-completing-square-1"
                                 problems={[
                                     {
-                                        prompt: <>Solve by completing the square: <InlineMath math="x^2+4x+3=0" /></>,
-                                        solution: <InlineMath math="(x+2)^2=1,\quad x=-1,-3" />,
+                                        prompt: <>Solve by completing the square: <ScrollMath math="x^2+4x+3=0" /></>,
+                                        solution: <ScrollMath math="(x+2)^2=1,\quad x=-1,-3" />,
                                     },
                                     {
-                                        prompt: <>Solve by completing the square: <InlineMath math="x^2+8x+7=0" /></>,
-                                        solution: <InlineMath math="(x+4)^2=9,\quad x=-1,-7" />,
+                                        prompt: <>Solve by completing the square: <ScrollMath math="x^2+8x+7=0" /></>,
+                                        solution: <ScrollMath math="(x+4)^2=9,\quad x=-1,-7" />,
                                     },
                                     {
-                                        prompt: <>Solve by completing the square: <InlineMath math="x^2-6x+5=0" /></>,
-                                        solution: <InlineMath math="(x-3)^2=4,\quad x=1,5" />,
+                                        prompt: <>Solve by completing the square: <ScrollMath math="x^2-6x+5=0" /></>,
+                                        solution: <ScrollMath math="(x-3)^2=4,\quad x=1,5" />,
                                     },
                                     {
-                                        prompt: <>Solve by completing the square: <InlineMath math="x^2+2x-7=0" /></>,
-                                        solution: <InlineMath math="(x+1)^2=8,\quad x=-1\pm2\sqrt{2}" />,
+                                        prompt: <>Solve by completing the square: <ScrollMath math="x^2+2x-7=0" /></>,
+                                        solution: <ScrollMath math="(x+1)^2=8,\quad x=-1\pm2\sqrt{2}" />,
                                     },
                                     {
-                                        prompt: <>Solve by completing the square: <InlineMath math="2x^2+4x-6=0" /></>,
-                                        solution: <InlineMath math="(x+1)^2=4,\quad x=1,-3" />,
+                                        prompt: <>Solve by completing the square: <ScrollMath math="2x^2+4x-6=0" /></>,
+                                        solution: <ScrollMath math="(x+1)^2=4,\quad x=1,-3" />,
                                     },
                                 ]}
                             />
@@ -1451,33 +1464,36 @@ export default function Prerequisite() {
                         <hr />
 
                         <h4>Properties of Complex Numbers</h4>
-                        <div>
-                            <table className="table table-bordered text-center">
+                        <div className="table-responsive mb-3">
+                            <table className="table table-bordered text-center align-middle mb-0">
                                 <thead>
-                                    <tr><th>Power</th><th>Calculation</th></tr>
+                                    <tr>
+                                        <th>Power</th>
+                                        <th>Calculation</th>
+                                    </tr>
                                 </thead>
                                 <tbody>
-                                    <tr><td>1</td><td><InlineMath math="i = \sqrt{-1}" /></td></tr>
-                                    <tr><td>2</td><td><InlineMath math="i^2 = -1" /></td></tr>
-                                    <tr><td>3</td><td><InlineMath math="i^3 = i^2 \cdot i = -i" /></td></tr>
-                                    <tr><td>4</td><td><InlineMath math="i^4 = i^2 \cdot i^2 = 1" /></td></tr>
-                                    <tr><td>5</td><td><InlineMath math="i^5 = i^4 \cdot i = i" /></td></tr>
+                                    <tr><td>1</td><td><ScrollMath math="i = \sqrt{-1}" /></td></tr>
+                                    <tr><td>2</td><td><ScrollMath math="i^2 = -1" /></td></tr>
+                                    <tr><td>3</td><td><ScrollMath math="i^3 = i^2 \cdot i = -i" /></td></tr>
+                                    <tr><td>4</td><td><ScrollMath math="i^4 = i^2 \cdot i^2 = 1" /></td></tr>
+                                    <tr><td>5</td><td><ScrollMath math="i^5 = i^4 \cdot i = i" /></td></tr>
                                 </tbody>
                             </table>
                         </div>
 
                         <h4>Addition & Subtraction of Complex Numbers</h4>
                         <div className="text-center my-3">
-                            <InlineMath math="(a + bi) + (c + di) = a + bi + c + di = a + c + bi + di = \boxed{a + c + (b + d)i}" /> .
+                            <ScrollMath math="(a + bi) + (c + di) = a + bi + c + di = a + c + bi + di = \boxed{a + c + (b + d)i}" /> .
                             <br />
                             <br />
-                            <InlineMath math="(a + bi) - (c + di) = \boxed{(a - c) + (b - d)i}" /> .<br />
+                            <ScrollMath math="(a + bi) - (c + di) = \boxed{(a - c) + (b - d)i}" /> .<br />
                         </div>
 
                         <h4>Product of Complex Numbers</h4>
                         <div>
                             <div className="text-center my-3">
-                                <InlineMath math="(a + bi) \cdot (c + di) = a(c + di) + bi(c + di)" /> .<br />
+                                <ScrollMath math="(a + bi) \cdot (c + di) = a(c + di) + bi(c + di)" /> .<br />
                             </div>
                             
                             <h5>Example</h5>
@@ -1490,9 +1506,9 @@ export default function Prerequisite() {
                             </p>
 
                             <div className="text-center my-3">
-                                <InlineMath math="2(5 - i) + 3i(5 - i)" /><br />
-                                <InlineMath math="10 - 2i + 15i - 3i^2" /><br />
-                                <InlineMath math="10 - 2i + 15i - 3(-1)" /><br />
+                                <InlineMath math="2(5 - i) + 3i(5 - i) =" /><br />
+                                <InlineMath math="10 - 2i + 15i - 3i^2 =" /><br />
+                                <InlineMath math="10 - 2i + 15i - 3(-1) =" /><br />
                                 <InlineMath math="\boxed{13 + 13i}" /><br />
                             </div>
                         </div>
@@ -1539,19 +1555,32 @@ export default function Prerequisite() {
                                 solutions.
                             </p>
 
-                            <table className="table table-bordered text-center">
-                                <thead>
-                                    <tr>
-                                        <th>Discriminant (<InlineMath math="\Delta=b^2-4ac" />)</th>
-                                        <th># of Solutions</th>
-                                    </tr>
-                                </thead>
-                                <tbody>
-                                    <tr><td><InlineMath math="\Delta > 0" /></td> <td>2 Real</td></tr>
-                                    <tr><td><InlineMath math="\Delta < 0" /></td> <td>2 Complex</td></tr>
-                                    <tr><td><InlineMath math="\Delta = 0" /></td> <td>1 Real</td></tr>
-                                </tbody>
-                            </table>
+                            <div className="table-responsive">
+                                <table className="table table-bordered text-center align-middle mb-0">
+                                    <thead>
+                                        <tr>
+                                            <th className="text-nowrap">
+                                                Discriminant (<InlineMath math="\Delta=b^2-4ac" />)
+                                            </th>
+                                            <th className="text-nowrap"># of Solutions</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td><InlineMath math="\Delta > 0" /></td>
+                                            <td className="text-nowrap">2 Real</td>
+                                        </tr>
+                                        <tr>
+                                            <td><InlineMath math="\Delta < 0" /></td>
+                                            <td className="text-nowrap">2 Complex</td>
+                                        </tr>
+                                        <tr>
+                                            <td><InlineMath math="\Delta = 0" /></td>
+                                            <td className="text-nowrap">1 Real</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
 
                             <h5>Example</h5>
                             <div className="text-center my-3">
@@ -1593,43 +1622,43 @@ export default function Prerequisite() {
                             problems={[
                                 {
                                     prompt: <>Simplify: <InlineMath math="i^{23}" /></>,
-                                    solution: <InlineMath math="i^{23}=i^{20}i^3=(i^4)^5 \cdot i^3=-i" />,
+                                    solution: <ScrollMath math="i^{23}=i^{20}i^3=(i^4)^5 \cdot i^3=-i" />,
                                 },
                                 {
                                     prompt: <>Simplify: <InlineMath math="(4+3i)+(2-7i)" /></>,
-                                    solution: <InlineMath math="6-4i" />,
+                                    solution: <ScrollMath math="6-4i" />,
                                 },
                                 {
                                     prompt: <>Simplify: <InlineMath math="(8+5i)-(3-2i)" /></>,
-                                    solution: <InlineMath math="5+7i" />,
+                                    solution: <ScrollMath math="5+7i" />,
                                 },
                                 {
                                     prompt: <>Multiply: <InlineMath math="(3+2i)(4-5i)" /></>,
-                                    solution: <InlineMath math="12-15i+8i-10i^2=22-7i" />,
+                                    solution: <ScrollMath math="12-15i+8i-10i^2=22-7i" />,
                                 },
                                 {
                                     prompt: <>Multiply: <InlineMath math="(2-3i)(2+3i)" /></>,
-                                    solution: <InlineMath math="4-9i^2=13" />,
+                                    solution: <ScrollMath math="4-9i^2=13" />,
                                 },
                                 {
-                                    prompt: <>Divide and express in standard form: <InlineMath math="\displaystyle \frac{4}{2+i}" /></>,
-                                    solution: <InlineMath math="\displaystyle \frac{4(2-i)}{(2+i)(2-i)}=\frac{8-4i}{5}=\frac{8}{5}-\frac{4}{5}i" />,
+                                    prompt: <>Divide and express in standard form: <ScrollMath math="\frac{4}{2+i}" /></>,
+                                    solution: <ScrollMath math="\displaystyle \frac{4(2-i)}{(2+i)(2-i)}=\frac{8-4i}{5}=\frac{8}{5}-\frac{4}{5}i" />,
                                 },
                                 {
-                                    prompt: <>Divide and express in standard form: <InlineMath math="\displaystyle\frac{3+i}{1-2i}" /></>,
-                                    solution: <InlineMath math="\displaystyle \frac{(3+i)(1+2i)}{(1-2i)(1+2i)}=\frac{1+7i}{5}=\frac{1}{5}+\frac{7}{5}i" />,
+                                    prompt: <>Divide and express in standard form: <ScrollMath math="\frac{3+i}{1-2i}" /></>,
+                                    solution: <ScrollMath math="\displaystyle \frac{(3+i)(1+2i)}{(1-2i)(1+2i)}=\frac{1+7i}{5}=\frac{1}{5}+\frac{7}{5}i" />,
                                 },
                                 {
                                     prompt: <>Solve using complex numbers: <InlineMath math="x^2+4=0" /></>,
-                                    solution: <InlineMath math="x^2=-4\implies x=\pm 2i" />,
+                                    solution: <ScrollMath math="x^2=-4\implies x=\pm 2i" />,
                                 },
                                 {
                                     prompt: <>Solve using the quadratic formula: <InlineMath math="x^2-2x+5=0" /></>,
-                                    solution: <InlineMath math="\Delta=4-20=-16,\quad x=1\pm 2i" />,
+                                    solution: <ScrollMath math="\Delta=4-20=-16,\quad x=1\pm 2i" />,
                                 },
                                 {
                                     prompt: <>How many real or complex solutions does <InlineMath math="2x^2+2x+5=0" /> have?</>,
-                                    solution: <InlineMath math="\Delta=4-40=-36<0,\quad \text{2 complex solutions}" />,
+                                    solution: <ScrollMath math="\Delta=4-40=-36<0,\quad \text{2 complex solutions}" />,
                                 },
                             ]}
                         />

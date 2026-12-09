@@ -1,5 +1,69 @@
+#root > :not(nav) { padding-top: 1.5rem; }
+
 [data-bs-theme="dark"]  .MafsView  { --mafs-bg: var(--bs-body-bg); --mafs-fg: #fff; }
 [data-bs-theme="light"] .MafsView  { --mafs-bg: #fff; --mafs-fg: #000; }
+
+
+/* Fixed \neq */
+.katex .rlap,
+.katex .llap,
+.katex .clap {
+    width: 0;
+    position: relative;
+}
+.katex .rlap > .inner,
+.katex .llap > .inner,
+.katex .clap > .inner {
+    position: absolute;
+}
+.katex .rlap > .fix,
+.katex .llap > .fix,
+.katex .clap > .fix {
+    display: inline-block;
+}
+.katex .llap > .inner { right: 0; }
+.katex .rlap > .inner,
+.katex .clap > .inner { left: 0; }
+.katex .mrel .rlap > .inner {
+    top: 0.05em;
+}
+
+
+.expr-scroll {
+    overflow-x: auto;
+    overflow-y: hidden;
+    font-size: clamp(0.85rem, 3.5vw, 1.2rem); /* shrinks a little on phones */
+}
+.expr-scroll .katex-display { margin: 0.25em 0; }
+
+
+.scroll-math {
+    display: inline-block;
+    max-width: 100%;
+    overflow-x: auto;
+    vertical-align: middle;
+    padding: 0.5rem 0.25rem;
+    line-height: 1.2;
+    text-size-adjust: 100%;
+    font-size: clamp(0.95rem, 3.8vw, 1.25rem);
+    scrollbar-width: thin;
+}
+
+.scroll-math .katex {
+    white-space: nowrap;
+}
+
+.scroll-math .katex .sizing.reset-size6.size3 { font-size: 0.7em; }  /* first-level sub/superscript */
+.scroll-math .katex .sizing.reset-size6.size1 { font-size: 0.5em; }  /* second-level */
+
+
+.boxed-math {
+    display: inline-block;
+    padding: 0.25rem 0.6rem;
+    border: 2px solid var(--bs-emphasis-color);  /* #000 in light mode, #fff in dark mode */
+    border-radius: 0.375rem;
+}
+
 
 .chevron { transition: transform 0.2s; }
 .collapsed > .chevron { transform: rotate(-90deg); }
