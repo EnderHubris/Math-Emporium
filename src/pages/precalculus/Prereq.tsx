@@ -51,10 +51,10 @@ export default function Prerequisite() {
                         description={`
                             Set-builder notation allows us to define a set of values following a desired rule or property.
                             In the proximate display we are defining the Set-builder notation for the following inequality
-                            regard all elements whose value is less-than or equal to 2. The example notation is read as
-                            "the set of all x values such that x is less-than or equal to 2". In Mathematics these sets
-                            tend to use special symbols regarding association and number-groups. Sets are also useful when
-                            we have a large range of data but only desire a sub-set of it.
+                            regard all elements whose value is less-than or equal to 2.\\n
+                            The example notation is read as "the set of all x values such that x is less-than or equal to 2".\\n
+                            In Mathematics these sets tend to use special symbols regarding association and number-groups.
+                            Sets are also useful when we have a large range of data but only desire a sub-set of it.
                         `}
                     />
 
@@ -78,11 +78,12 @@ export default function Prerequisite() {
 
                     <ExpressionDisplay
                         title="Interval notation"
-                        expr={String.raw`x \leq 2 \implies ( -\infty, 2 ]\\-4 < y \leq 7 \implies (-4, 7]`}
+                        expr={String.raw`x \leq 2 \implies ( -\infty, 2 ] \text{",  } -4 < y \leq 7 \implies (-4, 7]`}
                         description={`
                             Interval notation is a simple way to derive a continuous range of desired numbers
                             along a number line. In this notation parentheses means "not-included" and brackets
-                            means "included". Keep in mind that INFINITY is considered not-included, this is
+                            means "included".\\n
+                            Keep in mind that INFINITY is considered not-included, this is
                             because infinity is considered an unbounded value. In some instances you may encounter
                             a group of intervals connected through special symbols like union (U) to stitch two
                             separate intervals together.
@@ -433,8 +434,7 @@ export default function Prerequisite() {
 
                         <h4>Example</h4>
                         <p>
-                            Find the equation of a circle with center
-                            <InlineMath math="(2,3)" /> and radius <InlineMath math="4" />.
+                            Find the equation of a circle with center <InlineMath math="(2,3)" /> and radius <InlineMath math="4" />.
                         </p>
 
                         <div className="text-center my-3">
@@ -589,6 +589,8 @@ export default function Prerequisite() {
                                     y={(x) => 2 * x + 1}
                                     color="#2563eb"
                                 />
+
+                                <Point x={-1} y={-1} color="#16a34a" />
                                 <Point x={0} y={1} color="#16a34a" />
                                 <Point x={1} y={3} color="#16a34a" />
                                 <Point x={2} y={5} color="#16a34a" />
@@ -691,22 +693,90 @@ export default function Prerequisite() {
                             </strong>
                         </p>
 
-                        <h4>Example 1</h4>
+                        <h4>Example 1: Solving an Inequality</h4>
+
                         <p>Solve the following inequality:</p>
 
                         <div className="text-center my-3">
                             <InlineMath math="2x+4>10" />
+                        </div>
+
+                        <p>
+                            <strong>Step 1:</strong> Subtract 4 from both sides to isolate the term
+                            containing <InlineMath math="x" />.
+                        </p>
+
+                        <div className="text-center my-3">
+                            <InlineMath math="2x+4-4>10-4" />
                             <br />
                             <InlineMath math="2x>6" />
+                        </div>
+
+                        <p>
+                            <strong>Step 2:</strong> Divide both sides by 2 to solve for
+                            <InlineMath math="x" />.
+                        </p>
+
+                        <div className="text-center my-3">
+                            <InlineMath math="\displaystyle \frac{2x}{2}>\frac{6}{2}" />
                             <br />
                             <InlineMath math="x>3" />
                         </div>
 
+                        <p>
+                            <strong>Final Answer:</strong> Any value of <InlineMath math="x" />
+                            greater than 3 satisfies the inequality.
+                        </p>
+
+                        <div className="text-center my-3">
+                            <BoxedMath math="x > 3" />
+                        </div>
+
+                        <div className="alert alert-light border">
+                            <strong>Remember:</strong> When adding, subtracting, multiplying, or
+                            dividing by a positive number, the inequality sign stays the same.
+                        </div>
+
+
                         <h4>Example 2: Negative Coefficients</h4>
+
+                        <p>Solve the following inequality:</p>
+
                         <div className="text-center my-3">
                             <InlineMath math="-3x\leq12" />
-                            <br />
+                        </div>
+
+                        <p>
+                            <strong>Step 1:</strong> Divide both sides by -3 to isolate
+                            <InlineMath math="x" />.
+                        </p>
+
+                        <div className="text-center my-3">
+                            <InlineMath math="\displaystyle \frac{-3x}{-3}\leq\frac{12}{-3}" />
+                        </div>
+
+                        <p>
+                            <strong>Step 2:</strong> Since we divided by a negative number,
+                            we must reverse the inequality sign from <InlineMath math="\leq" /> to <InlineMath math="\geq" />.
+                        </p>
+
+                        <div className="text-center my-3">
                             <InlineMath math="x\geq-4" />
+                        </div>
+
+                        <p>
+                            <strong>Final Answer:</strong> Any value of <InlineMath math="x" />
+                            greater than or equal to -4 satisfies the inequality.
+                        </p>
+
+                        <div className="text-center my-3">
+                            <BoxedMath math="x \geq -4" />
+                        </div>
+
+                        <div className="alert alert-warning border">
+                            <strong>Important Rule:</strong> Whenever you multiply or divide
+                            both sides of an inequality by a negative number, you MUST reverse
+                            the inequality sign.
                         </div>
 
                         <p>
@@ -721,13 +791,13 @@ export default function Prerequisite() {
                         </p>
 
                         <div className="mx-auto" style={{ maxWidth: 500 }}>
-                            <Mafs height={120} viewBox={{ x: [-5, 7], y: [-1, 1] }} pan={false}>
+                            <Mafs height={120} viewBox={{ x: [-2, 6], y: [-1, 1] }} zoom={false} pan={false}>
                                 <Coordinates.Cartesian
                                     yAxis={false}
                                 />
                                 <Line.Segment
                                     point1={[3, 0]}
-                                    point2={[6.5, 0]}
+                                    point2={[10, 0]}
                                     color="#2563eb"
                                 />
                                 <Point x={3} y={0} color="#2563eb" />
@@ -890,8 +960,8 @@ export default function Prerequisite() {
                                     color="#2563eb"
                                 />
                                 <Line.Segment
-                                    point1={[2, -5]}
-                                    point2={[2, 5]}
+                                    point1={[2, -10]}
+                                    point2={[2, 10]}
                                     color="#9333ea"
                                 />
                             </Mafs>
@@ -1010,28 +1080,20 @@ export default function Prerequisite() {
 
                         <p>
                             The roots (or zeros) of a quadratic are the x-values
-                            where the graph crosses or touches the x-axis.
-                            They can be found by setting the equation equal to zero.
+                            where the graph crosses or touches the x-axis. They
+                            can be found by setting the equation equal to zero.
+
+                            There are two ways we can find the zeros, either
+                            we draw the <b>graph</b>, like above, or use <b>algebra</b>.
                         </p>
-
-                        <p>For example:</p>
-
-                        <div className="text-center my-3">
-                            <InlineMath math="x^2-5x+6=0" />
-                            <br />
-                            <InlineMath math="(x-2)(x-3)=0" />
-                            <br />
-                            <InlineMath math="x=2,\quad x=3" />
-                        </div>
 
                         <h4>The Quadratic Formula</h4>
 
                         <p>
-                            When a quadratic cannot easily be factored, the
-                            quadratic formula can be used to find its roots.
+                            This formula is the first of many algebraic methods we will cover.
                         </p>
 
-                        <div className="text-center my-4">
+                        <div className="text-center">
                             <ScrollMath math="x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}" display className="my-2" />
                         </div>
 
@@ -1052,7 +1114,7 @@ export default function Prerequisite() {
 
                         <h4>Example 2: Using the Quadratic Formula</h4>
 
-                        <p>Solve:</p>
+                        <p>Solve using the Quadratic Formula:</p>
 
                         <div className="text-center my-3">
                             <InlineMath math="x^2+2x-8=0" />
@@ -1116,25 +1178,15 @@ export default function Prerequisite() {
                         />
                     </div>
 
+
                     <section id="section10-b" className="mt-2">
                         <h3>Solving Quadratics</h3>
 
                         <div className="mx-5">
                             <p>
-                                A quadratic equation can be solved using several
-                                different methods. Two common algebraic methods are
-                                <strong> factoring</strong> and
-                                <strong> completing the square</strong>.
+                                For some quadratic equations using the quadratic formula can be an exhaustive algebraic method,
+                                we will cover two common algebraic methods that solve this issue. <strong>Factoring</strong> and <strong>Completing the Square</strong>.
                             </p>
-
-                            <p>
-                                The goal is to find the values of <InlineMath math="x" /> that
-                                make the quadratic equation equal to zero.
-                            </p>
-
-                            <div className="text-center my-3">
-                                <InlineMath math="ax^2+bx+c=0" />
-                            </div>
 
                             <hr />
 
@@ -1156,7 +1208,7 @@ export default function Prerequisite() {
                             </p>
 
                             <div className="text-center my-3">
-                                <InlineMath math="ab=0\implies a=0\text{ or }b=0" />
+                                <ScrollMath math="ab=0\implies a=0\text{ or }b=0" />
                             </div>
 
                             <h5>Steps for Factoring</h5>
@@ -1169,104 +1221,239 @@ export default function Prerequisite() {
                                 <li>Solve for <InlineMath math="x" />.</li>
                             </ol>
 
-                            <h5>Steps for Factoring Using FOIL</h5>
-                            Another useful technique for factoring quadratics is using <b>FOIL</b>. FOIL is, an memory acronym like PEMDAS, used to
-                            help convert a factored quadratic back into its <InlineMath math="ax^2 + bx + c = 0" />
-                            <ol>
-                                <li>
-                                    <b>Write the quadratic in standard form:</b> <InlineMath math="ax^2 + bx + c = 0" />.
-                                </li>
-                                <li>
-                                    <b>Find two numbers</b> whose product is <InlineMath math="c" /> and whose sum is <InlineMath math="b" />.
+                            <div>
+                                <h5>Example</h5>
+                                <div className="text-center my-3">
+                                    <InlineMath math="x^2+2x=8" />
+                                </div>
+
+                                <p>
+                                    <strong>Step 1:</strong> Subtract 8 on both sides setting the equation equal to 0.
+                                    <div className="text-center my-3">
+                                        <InlineMath math="x^2+2x-8=0" />
+                                    </div>
+                                </p>
+
+                                <p>
+                                    <strong>Step 2:</strong> Find a two numbers whose product is -8 and their sum is 2.
+                                    <div className="text-center my-3">
+                                        <InlineMath math="4 \cdot -2 = -8" /><br/>
+                                        <InlineMath math="4-2=2" />
+                                    </div>
+                                </p>
+
+                                <h5>Using FOIL</h5>
+                                Now that we have our two numbers what do we do next? Use <b>FOIL</b>, FOIL is, an memory acronym like PEMDAS we will cover in the next step, used to
+                                help convert a factored quadratic back into the form:<br/>
+                                <InlineMath math="ax^2 + bx + c = 0" /><br/><br/>
+
+                                <p>
+                                    <strong>Step 3:</strong> Create two binomials by adding 4 to x in one group and subtracting 2 from x in the other.
+
+                                    <div className="scroll-math alert alert-light border">
+                                        <strong>Binomials</strong> are just expressions where we have two terms separated by +/- symbols i.e, <br/><br/> <InlineMath math="\displaystyle (x+1), (5-2x), \left(\frac{2}{7}x+9y\right)" />
+                                    </div>
+
+                                    <div className="text-center">
+                                        <InlineMath math="(x+4), (x-2)" />
+                                    </div>
+                                </p>
+
+                                <p>
+                                    <strong>Step 4:</strong> Set the product of the two binomials equal to 0 and solve for x.
+
+                                    <div className="text-center my-3">
+                                        <InlineMath math="(x+4)(x-2) = 0" /><br/>
+                                        <BoxedMath math="x = -4, 2" />
+                                    </div>
+                                </p>
+
+                                <h5>How can I check by binomials?</h5>
+                                <div>
                                     <p>
-                                        For example, in <InlineMath math="x^2 + 5x + 6 = 0" />, we need two numbers that multiply to 6 and add to 5. Those numbers are 2 and 3.
+                                        This is where FOIL is useful. By following the acronym, in the list below, if your
+                                        binomials are correct you will recreate the original quadratic equation.
                                     </p>
-                                </li>
-                                <li>
-                                    <b>Write the factors</b> using those two numbers: <InlineMath math="(x + 2)(x + 3) = 0" />.
-                                </li>
-                                <li>
-                                    <b>Check your answer using FOIL:</b>
+
+                                    <div className="mb-3">
+                                        <InlineMath math="(x+4)(x-2) = 0" />
+                                    </div>
+
                                     <ul>
                                         <li><strong>F</strong>irst: <InlineMath math="x \cdot x = x^2" /></li>
-                                        <li><strong>O</strong>uter: <InlineMath math="x \cdot 3 = 3x" /></li>
-                                        <li><strong>I</strong>nner: <InlineMath math="2 \cdot x = 2x" /></li>
-                                        <li><strong>L</strong>ast: <InlineMath math="2 \cdot 3 = 6" /></li>
+                                        <li><strong>O</strong>uter: <InlineMath math="x \cdot -2 = -2x" /></li>
+                                        <li><strong>I</strong>nner: <InlineMath math="4 \cdot x = 4x" /></li>
+                                        <li><strong>L</strong>ast: <InlineMath math="4 \cdot -2 = -8" /></li>
                                     </ul>
+
                                     <p>
-                                        Combine like terms: <InlineMath math="x^2 + 3x + 2x + 6 = x^2 + 5x + 6" />.
+                                        Write these products in order of FOIL.
                                     </p>
-                                </li>
-                                <li>
-                                    <b>Solve using the Zero Product Property:</b> <InlineMath math="x + 2 = 0" /> or <InlineMath math="x + 3 = 0" />.
+                                    <div>
+                                        <InlineMath math="\displaystyle x^2 -2x + 4x -8 = 0" />
+                                    </div>
+
                                     <p>
-                                        Therefore, <BoxedMath math={String.raw`x = -2,\ -3`} /> .
+                                        Now we combine like-terms (-2x and 4x) and simplify.
                                     </p>
-                                </li>
-                            </ol>
-
-                            <h5>Example 1: Simple Factoring</h5>
-
-                            <p>Solve the following quadratic:</p>
-
-                            <div className="text-center my-3">
-                                <InlineMath math="x^2+5x+6=0" />
+                                    <div>
+                                        <ScrollMath math="x^2 -2x + 4x -8 = x^2 + 2x -8" />
+                                    </div>
+                                </div>
+                            
                             </div>
 
-                            <p>
-                                First, find two numbers that multiply to 6 and add
-                                to 5. Those numbers are 2 and 3.
-                            </p>
+                            <div className="mt-4">
+                                <h5>Factoring with a Negative Coefficient</h5>
+                                <div className="text-center my-3">
+                                    <p>Some quadratic equations will have <InlineMath math="a \ne 1"/> and may be negative. Lets look at a few examples of this.</p>
+                                    <InlineMath math="x^2+2x=8" />
+                                </div>
 
-                            <div className="text-center my-3">
-                                <InlineMath math="(x+2)(x+3)=0" />
-                                <br />
+                                <h6>Example 1: Leading Coefficient Greater Than 1</h6>
 
-                                <i>FOIL can be used to test if your factoring is correct. If your factor is correct you will recreate the original quadratic.</i>
+                                    <p>Solve the following equation:</p>
+
+                                    <div className="text-center my-3">
+                                        <InlineMath math="2x^2+7x+3=0" />
+                                    </div>
+
+                                    <p>
+                                        <strong>Step 1:</strong> Identify the coefficients and multiply
+                                        the leading coefficient by the constant.
+                                    </p>
+
+                                    <div className="text-center my-3">
+                                        <InlineMath math="a=2,\quad b=7,\quad c=3" />
+                                        <br />
+                                        <InlineMath math="a \cdot c=2(3)=6" />
+                                    </div>
+
+                                    <p>
+                                        <strong>Step 2:</strong> Find two numbers that multiply to 6
+                                        and add to 7. Those numbers are 6 and 1.
+                                    </p>
+
+                                    <div className="text-center my-3">
+                                        <InlineMath math="6(1)=6 \qquad 6+1=7" />
+                                    </div>
+
+                                    <p>
+                                        <strong>Step 3:</strong> Review FOIL using 6 and 1.
+                                    </p>
+
+                                    <div className="text-center my-3">
+                                        <div className="alert alert-light border">
+                                            <strong>Notice:</strong> 7x = Outter + Inner, you used the outter terms a & c to compute 6.
+                                            Therefor you have 7x = 6x + Inner, where Inner is z times x.
+                                        </div>
+                                    </div>
+
+                                    <p>By applying FOIL your binomials will look like the following</p>
+                                    <div className="text-center my-3">
+                                        <InlineMath math="(2x + z)(x + 3)" />
+                                    </div>
+
+                                    <p>
+                                        <strong>Step 4:</strong> Solve for z, find the value for Inner.
+                                    </p>
+
+                                    <div className="text-center my-3">
+                                        <ScrollMath math="7 = 6 + z \implies 7-6 = z \implies (2x + 1)(x + 3)" />
+                                    </div>
+
+                                    <p>
+                                        <strong>Step 5:</strong> Set each factor equal to zero and solve.
+                                    </p>
+
+                                    <div className="text-center my-3">
+                                        <InlineMath math="2x+1=0 \qquad x+3=0" />
+                                        <br />
+                                        <InlineMath math="\displaystyle x=-\frac{1}{2} \qquad x=-3" />
+                                    </div>
+
+                                    <p><strong>Final Answer:</strong></p>
+
+                                    <div className="text-center my-3">
+                                        <BoxedMath math="\displaystyle x=-\frac{1}{2},\ -3" />
+                                    </div>
+
+                                    <hr />
+
+                                    <h6>Example 2: Negative Leading Coefficient</h6>
+
+                                    <p>Solve the following equation:</p>
+
+                                    <div className="text-center my-3">
+                                        <InlineMath math="-2x^2+5x+3=0" />
+                                    </div>
+
+                                    <p>
+                                        <strong>Step 1:</strong> Identify the coefficients and multiply
+                                        the leading coefficient by the constant.
+                                    </p>
+
+                                    <div className="text-center my-3">
+                                        <InlineMath math="a=-2,\quad b=5,\quad c=3" />
+                                        <br />
+                                        <InlineMath math="a \cdot c=(-2)(3)=-6" />
+                                    </div>
+
+                                    <p>
+                                        <strong>Step 2:</strong> Find two numbers that multiply to -6
+                                        and add to 5. Those numbers are 6 and -1.
+                                    </p>
+
+                                    <div className="text-center my-3">
+                                        <InlineMath math="6(-1)=-6" /><br/>
+                                        <InlineMath math="6+(-1)=5" />
+                                    </div>
+
+                                    <p>
+                                        <strong>Step 3:</strong> Review FOIL using 6 and -1.
+                                    </p>
+
+                                    <div className="text-center my-3">
+                                        <div className="alert alert-light border">
+                                            <strong>Notice:</strong> 5x = Outter + Inner, you used the outter terms a & c to compute -6.
+                                            Therefor you have 5x = 6x - Inner, where inner is z times x. Pay attention to the signs!
+                                        </div>
+                                    </div>
+
+                                    <p>By applying FOIL your binomials will look like the following</p>
+                                    <div className="text-center my-3">
+                                        <InlineMath math="(2x + z)(-x + 3)" />
+
+                                        <div className="alert alert-light border">
+                                            <strong>Notice:</strong> Pay attention to the signs when choosing your binomials. The signs determine whether the terms multiply and add to the correct coefficients when you FOIL.
+                                        </div>
+                                    </div>
+
+                                    <p>
+                                        <strong>Step 4:</strong> Solve for z, find the value for Inner.
+                                    </p>
+
+                                    <div className="text-center my-3">
+                                        <ScrollMath math="5 = 6 - z \implies z = 1" /><br/>
+                                        <InlineMath math="(2x + 1)(-x + 3)" />
+                                    </div>
+
+                                    <p>
+                                        <strong>Step 5:</strong> Set each factor equal to zero and solve.
+                                    </p>
+
+                                    <div className="text-center my-3">
+                                        <InlineMath math="2x+1=0 \qquad -x+3=0" />
+                                        <br />
+                                        <BoxedMath math="\displaystyle x=-\frac{1}{2} \qquad x=3" />
+                                    </div>
+
+                                    <p><strong>Final Answer:</strong></p>
+
+                                    <div className="text-center my-3">
+                                        <InlineMath math="\displaystyle x=-\frac{1}{2},\ 3" />
+                                    </div>
                             </div>
-
-                            <p>Apply the Zero Product Property:</p>
-
-                            <div className="text-center my-3">
-                                <InlineMath math="x+2=0\quad\text{or}\quad x+3=0" />
-                                <br />
-                                <InlineMath math="x=-2\quad\text{or}\quad x=-3" />
-                            </div>
-
-                            <p>
-                                Therefore, the solutions are
-                                <InlineMath math="x=-2" /> and <InlineMath math="x=-3" />.
-                            </p>
-
-                            <h5>Example 2: Factoring with a Leading Coefficient</h5>
-
-                            <p>Solve:</p>
-
-                            <div className="text-center my-3">
-                                <InlineMath math="2x^2+7x+3=0" />
-                            </div>
-
-                            <p>
-                                We can factor this expression into:
-                            </p>
-
-                            <div className="text-center my-3">
-                                <InlineMath math="(2x+1)(x+3)=0" />
-                            </div>
-
-                            <p>Set each factor equal to zero:</p>
-
-                            <div className="text-center my-3">
-                                <ScrollMath math="2x+1=0\quad\text{or}\quad x+3=0" display />
-                                <br />
-                                <ScrollMath math="x=-\frac{1}{2}\quad\text{or}\quad x=-3" display />
-                            </div>
-
-                            <p>
-                                The solutions are <InlineMath math="\displaystyle x=-\frac12" /> and <InlineMath math="x=-3" />.
-                            </p>
-
-                            <h5>Practice: Factoring</h5>
 
                             <PracticeSection
                                 id="quadratic-factoring-1"
@@ -1310,7 +1497,7 @@ export default function Prerequisite() {
 
                             <div className="text-center my-3">
                                 <ScrollMath math="x^2 + bx + \left(\frac{b}{2}\right)^2 = c + \left(\frac{b}{2}\right)^2" display />
-                                <p>Keep in mind that the following must always be true: <InlineMath math="a=1"/></p>
+                                <p>Keep in mind that the following must always be true: <InlineMath math="a=1 \text{ and } b,c \in \mathbb{R}"/></p>
                             </div>
 
                             <h5>Steps for Completing the Square</h5>
@@ -1318,7 +1505,7 @@ export default function Prerequisite() {
                             <ol style={{ lineHeight: 1.9 }}>
                                 <li>Move the constant term to the opposite side.</li>
                                 <li>Make sure the coefficient of <InlineMath math="x^2" /> is 1 by dividing if necessary.</li>
-                                <li>Take half of the coefficient of <InlineMath math="x" />.</li>
+                                <li>Take half of the coefficient <InlineMath math="\left(b\right)" /> of <InlineMath math="x" />.</li>
                                 <li>Square that value.</li>
                                 <li>Add the result to both sides of the equation.</li>
                                 <li>Factor the perfect square trinomial.</li>
@@ -1334,7 +1521,7 @@ export default function Prerequisite() {
                             </div>
 
                             <p>
-                                First, move the constant to the other side:
+                                <strong>Step 1:</strong> Move the constant to the other side:
                             </p>
 
                             <div className="text-center my-3">
@@ -1342,15 +1529,14 @@ export default function Prerequisite() {
                             </div>
 
                             <p>
-                                Take half of the coefficient of <InlineMath math="x" />
-                                and square it:
+                                <strong>Step 2:</strong> Take half of the coefficient of <InlineMath math="x" /> and square it:
                             </p>
 
                             <div className="text-center my-3">
                                 <InlineMath math="\displaystyle \left(\frac{6}{2}\right)^2=9" />
                             </div>
 
-                            <p>Add 9 to both sides and factor the Left-Hand-Side:</p>
+                            <p><strong>Step 3:</strong> Add 9 to both sides and factor the Left-Hand-Side:</p>
 
                             <div className="text-center my-3">
                                 <InlineMath math="x^2+6x+9=-5+9" />
@@ -1358,7 +1544,7 @@ export default function Prerequisite() {
                                 <InlineMath math="(x+3)^2=4" />
                             </div>
 
-                            <p>Take the square root of both sides:</p>
+                            <p><strong>Step 4:</strong> Take the square root of both sides:</p>
 
                             <div className="text-center my-3">
                                 <InlineMath math="x+3=\pm\sqrt{4}" />
@@ -1368,7 +1554,9 @@ export default function Prerequisite() {
                                 <InlineMath math="x=-3\pm2" />
                                 <br />
 
-                                <i>A positive number always has both a positive and a negative square root i.e, <InlineMath math="x^2 = 9, x = \pm3" /></i>
+                                <div className="alert alert-light border">
+                                    <strong>Remember:</strong> A positive number always has both a positive and a negative square root i.e, <InlineMath math="x^2 = 9, x = \pm3" />.
+                                </div>
                             </div>
 
                             <p>
@@ -1383,25 +1571,25 @@ export default function Prerequisite() {
                                 <InlineMath math="2x^2+8x+6=0" />
                             </div>
 
-                            <p>Divide every term by 2:</p>
+                            <p><strong>Step 1:</strong> Divide every term by 2:</p>
 
                             <div className="text-center my-3">
                                 <InlineMath math="x^2+4x+3=0" />
                             </div>
 
-                            <p>Rearrange the terms, moving 3 to the Right-Hand-Side:</p>
+                            <p><strong>Step 2:</strong> Rearrange the terms, moving 3 to the Right-Hand-Side:</p>
                             <div className="text-center my-3">
                                 <InlineMath math="x^2+4x=-3" /><br/>
                                 <i>Notice that <InlineMath math="c=-3" /></i>
                             </div>
 
-                            <p>Take half of 4 and square it:</p>
+                            <p><strong>Step 3:</strong> Take half of 4 and square it:</p>
 
                             <div className="text-center my-3">
                                 <InlineMath math="\displaystyle \left(\frac{4}{2}\right)^2=4" />
                             </div>
 
-                            <p>Add 4 to both sides and factor the Left-Hand-Side:</p>
+                            <p><strong>Step 4:</strong> Add 4 to both sides and factor the Left-Hand-Side:</p>
 
                             <div className="text-center my-3">
                                 <InlineMath math="x^2+4x+4=1" />
@@ -1409,7 +1597,7 @@ export default function Prerequisite() {
                                 <InlineMath math="(x+2)^2=1" />
                             </div>
 
-                            <p>Take the square root of both sides and solve for x:</p>
+                            <p><strong>Step 5:</strong> Take the square root of both sides and solve for x:</p>
 
                             <div className="text-center my-3">
                                 <InlineMath math="x+2=\pm1" />
@@ -1524,7 +1712,7 @@ export default function Prerequisite() {
                             </div>
 
                             <p>
-                                First multiply the top & bottom of the fraction with the conjucate of the denominator:
+                                <strong>Step 1:</strong> Multiply the top & bottom of the fraction with the conjucate of the denominator:
                             </p>
 
                             <div className="text-center my-3">
@@ -1533,7 +1721,7 @@ export default function Prerequisite() {
                             </div>
 
                             <p>
-                                Simplify:
+                                <strong>Step 2:</strong> Simplify:
                             </p>
 
                             <div className="text-center my-3">
@@ -1541,7 +1729,7 @@ export default function Prerequisite() {
                             </div>
                             
                             <p>
-                                Break down the fraction:
+                                <strong>Step 3:</strong> Break down the fraction:
                             </p>
 
                             <div className="text-center my-3">
@@ -1594,7 +1782,7 @@ export default function Prerequisite() {
                             </div>
 
                             <p>
-                                Identify the terms:
+                                <strong>Step 1:</strong> Identify the terms:
                             </p>
 
                             <div className="text-center my-3">
@@ -1602,7 +1790,7 @@ export default function Prerequisite() {
                             </div>
 
                             <p>
-                                Substitute variables in the quadratic formula:
+                                <strong>Step 2:</strong> Substitute variables in the quadratic formula:
                             </p>
 
                             <div className="text-center my-3">
@@ -1613,7 +1801,7 @@ export default function Prerequisite() {
                             </div>
 
                             <p>
-                                Simplify the Radical:
+                                <strong>Step 3:</strong> Simplify the Radical:
                             </p>
 
                             <div className="text-center my-3">

@@ -21,7 +21,9 @@ export default function ExpressionDisplay({ title, expr, description }: DisplayP
             </div>
 
             <div className="col-12 col-md-5">
-                <p className="mb-0">{description}</p>
+                {description.split('\\n').map(line => (
+                    <p className="mb-2">{line}</p>
+                ))}
             </div>
         </div>
     );
