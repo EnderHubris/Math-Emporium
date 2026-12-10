@@ -1644,15 +1644,15 @@ export default function PolyPowRatFuncs() {
                                 <tbody>
                                     <tr>
                                         <th style={{ "borderBottom": "3px solid #111", "borderRight": "3px solid #111" }}>2</th>
-                                        <td>1</td> <td>-4</td> <td>1</td> <td>6</td>
+                                        <td>1</td><td>-4</td><td>1</td><td>6</td>
                                     </tr>
                                     <tr>
                                         <td></td>
-                                        <td></td> <td>2</td> <td>-4</td> <td>-6</td>
+                                        <td></td><td>2</td><td>-4</td><td>-6</td>
                                     </tr>
                                     <tr style={{ "borderTop": "3px solid #111" }}>
                                         <th></th>
-                                        <td>1</td> <td>-2</td> <td>-3</td> <td>0</td>
+                                        <td>1</td><td>-2</td><td>-3</td><td>0</td>
                                     </tr>
                                 </tbody>
                             </table>

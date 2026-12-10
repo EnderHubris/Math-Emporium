@@ -1227,27 +1227,27 @@ export default function Prerequisite() {
                                     <InlineMath math="x^2+2x=8" />
                                 </div>
 
-                                <p>
+                                <div>
                                     <strong>Step 1:</strong> Subtract 8 on both sides setting the equation equal to 0.
                                     <div className="text-center my-3">
                                         <InlineMath math="x^2+2x-8=0" />
                                     </div>
-                                </p>
+                                </div>
 
-                                <p>
+                                <div>
                                     <strong>Step 2:</strong> Find a two numbers whose product is -8 and their sum is 2.
                                     <div className="text-center my-3">
                                         <InlineMath math="4 \cdot -2 = -8" /><br/>
                                         <InlineMath math="4-2=2" />
                                     </div>
-                                </p>
+                                </div>
 
                                 <h5>Using FOIL</h5>
                                 Now that we have our two numbers what do we do next? Use <b>FOIL</b>, FOIL is, an memory acronym like PEMDAS we will cover in the next step, used to
                                 help convert a factored quadratic back into the form:<br/>
                                 <InlineMath math="ax^2 + bx + c = 0" /><br/><br/>
 
-                                <p>
+                                <div>
                                     <strong>Step 3:</strong> Create two binomials by adding 4 to x in one group and subtracting 2 from x in the other.
 
                                     <div className="scroll-math alert alert-light border">
@@ -1257,16 +1257,16 @@ export default function Prerequisite() {
                                     <div className="text-center">
                                         <InlineMath math="(x+4), (x-2)" />
                                     </div>
-                                </p>
+                                </div>
 
-                                <p>
+                                <div>
                                     <strong>Step 4:</strong> Set the product of the two binomials equal to 0 and solve for x.
 
                                     <div className="text-center my-3">
                                         <InlineMath math="(x+4)(x-2) = 0" /><br/>
                                         <BoxedMath math="x = -4, 2" />
                                     </div>
-                                </p>
+                                </div>
 
                                 <h5>How can I check by binomials?</h5>
                                 <div>
