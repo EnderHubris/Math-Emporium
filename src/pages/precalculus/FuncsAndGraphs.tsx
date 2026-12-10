@@ -926,8 +926,10 @@ export default function FuncsAndGraphs() {
                             />
                         </div>
                     </section>
+                </section>
 
-                    <section id="section2" className="mt-2">
+
+                <section id="section2" className="mt-2">
                         <h2>12-Basic Functions</h2>
 
                         <div className="row g-3 mx-2">
@@ -965,6 +967,7 @@ export default function FuncsAndGraphs() {
                             ))}
                         </div>
                     </section>
+
 
                     <section id="section3" className="mt-2">
                         <h2>Building Functions from Functions</h2>
@@ -1158,6 +1161,7 @@ export default function FuncsAndGraphs() {
                             />
                         </div>
                     </section>
+
 
                     <section id="section4" className="mt-2">
                         <h2>Parametric Relations and Inverses</h2>
@@ -1469,6 +1473,7 @@ export default function FuncsAndGraphs() {
                         </div>
                     </section>
 
+
                     <section id="section5" className="mt-2">
                         <h2>Graphical Transformations</h2>
 
@@ -1650,6 +1655,7 @@ export default function FuncsAndGraphs() {
                             />
                         </div>
                     </section>
+                    
 
                     <section id="section6" className="mt-2">
                         <h2>Modeling with Functions</h2>
@@ -1994,8 +2000,6 @@ export default function FuncsAndGraphs() {
                             />
                         </div>
                     </section>
-                    
-                </section>
 
                 {/*
                     <section id="section#">
