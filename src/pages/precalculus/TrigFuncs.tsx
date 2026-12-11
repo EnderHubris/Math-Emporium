@@ -194,27 +194,82 @@ export default function TrigFuncs() {
                         problems={[
                             {
                                 prompt: <>Convert <InlineMath math="42^\circ 18' 36''" /> to decimal degrees.</>,
-                                solution: <><ScrollMath math="42+\frac{18}{60}+\frac{36}{3600}=42.31^\circ" display /><BoxedMath math="42.31^\circ" /></>,
+                                solution: <><ScrollMath math="42+\frac{18}{60}+\frac{36}{3600}=42.31^\circ\quad" display /><BoxedMath math="42.31^\circ" /></>,
                             },
                             {
                                 prompt: <>Convert <InlineMath math="73.625^\circ" /> to DMS.</>,
-                                solution: <><ScrollMath math="0.625(60)=37.5'" display /><ScrollMath math="0.5(60)=30''" display /><BoxedMath math="73^\circ 37' 30''" /></>,
+                                solution: <><ScrollMath math="0.625(60)=37.5'" display /><ScrollMath math="0.5(60)=30''\quad" display /><BoxedMath math="73^\circ 37' 30''" /></>,
                             },
                             {
                                 prompt: <>Convert <InlineMath math="225^\circ" /> to radians.</>,
-                                solution: <><ScrollMath math="225\cdot\frac{\pi}{180}=\frac{5\pi}{4}" display /><BoxedMath math="\frac{5\pi}{4}" /></>,
+                                solution: <><ScrollMath math="225\cdot\frac{\pi}{180}=\frac{5\pi}{4}\quad" display /><BoxedMath math="\frac{5\pi}{4}" /></>,
                             },
                             {
                                 prompt: <>Convert <InlineMath math="\displaystyle \frac{7\pi}{6}" /> radians to degrees.</>,
-                                solution: <><ScrollMath math="\frac{7\pi}{6}\cdot\frac{180}{\pi}=210^\circ" display /><BoxedMath math="210^\circ" /></>,
+                                solution: <><ScrollMath math="\frac{7\pi}{6}\cdot\frac{180}{\pi}=210^\circ\quad" display /><BoxedMath math="210^\circ" /></>,
                             },
                             {
                                 prompt: <>Find the arc length of a circle with radius 8 and central angle <InlineMath math="\displaystyle \frac{3\pi}{4}" />.</>,
-                                solution: <><ScrollMath math="s=8\left(\frac{3\pi}{4}\right)=6\pi" display /><BoxedMath math="6\pi" /></>,
+                                solution: <><ScrollMath math="s=8\left(\frac{3\pi}{4}\right)=6\pi\quad" display /><BoxedMath math="6\pi" /></>,
+                            },
+                            {
+                                prompt: <>Find the arc length of a circle with radius 12 and central angle <InlineMath math="60^\circ" />.</>,
+                                solution: <>
+                                    <ScrollMath math="s=\frac{60}{360}(2\pi\cdot12)\quad" display /><BoxedMath math="s=4\pi" />
+                                </>,
+                            },
+                            {
+                                prompt: <>A circle has a radius of 15 cm and a central angle of <InlineMath math="120^\circ" />. Find the arc length.</>,
+                                solution: <>
+                                    <ScrollMath math="s=\frac{120}{360}(2\pi\cdot15)\quad" display /><BoxedMath math="s=10\pi\text{ cm}" />
+                                </>,
+                            },
+                            {
+                                prompt: <>Find the arc length when the radius is 9 inches and the central angle is <InlineMath math="\displaystyle \frac{2\pi}{3}" /> radians.</>,
+                                solution: <>
+                                    <ScrollMath math="s=r\theta=9\left(\frac{2\pi}{3}\right)\quad" display /><BoxedMath math="s=6\pi\text{ in}" />
+                                </>,
+                            },
+                            {
+                                prompt: <>A circle has a radius of 7 and a central angle of <InlineMath math="\displaystyle \frac{5\pi}{6}" /> radians. Find the arc length.</>,
+                                solution: <>
+                                    <ScrollMath math="s=7\left(\frac{5\pi}{6}\right)\quad" display />
+                                    <BoxedMath math="s=\frac{35\pi}{6}" />
+                                </>,
+                            },
+                            {
+                                prompt: <>An arc has a length of <InlineMath math="8\pi" /> and belongs to a circle with radius 12. Find its central angle in radians.</>,
+                                solution: <>
+                                    <ScrollMath math="8\pi=12\theta\quad" display />
+                                    <ScrollMath math="\theta=\frac{8\pi}{12}\quad" display />
+                                    <BoxedMath math="\theta=\frac{2\pi}{3}\quad" />
+                                </>,
+                            },
+                            {
+                                prompt: <>An arc has a length of 10 cm in a circle with radius 20 cm. Find its central angle in degrees.</>,
+                                solution: <>
+                                    <ScrollMath math="10=\frac{\theta}{360}(2\pi\cdot20)\quad" display />
+                                    <ScrollMath math="\theta=\frac{10(360)}{40\pi}\quad" display />
+                                    <BoxedMath math="\theta=\frac{90}{\pi}^\circ\approx28.65^\circ" />
+                                </>,
+                            },
+                            {
+                                prompt: <>A circle has a radius of 6 meters. Find the arc length corresponding to a central angle of <InlineMath math="150^\circ" />.</>,
+                                solution: <>
+                                    <ScrollMath math="s=\frac{150}{360}(2\pi\cdot6)\quad" display />
+                                    <BoxedMath math="s=5\pi\text{ m}" />
+                                </>,
+                            },
+                            {
+                                prompt: <>A circular track has a radius of 50 meters. How far does a runner travel along the track when moving through a central angle of <InlineMath math="\displaystyle \frac{3\pi}{5}" /> radians?</>,
+                                solution: <>
+                                    <ScrollMath math="s=50\left(\frac{3\pi}{5}\right)\quad" display />
+                                    <BoxedMath math="s=30\pi\text{ m}" />
+                                </>,
                             },
                             {
                                 prompt: <>Approximately how many nautical miles are represented by 4.5 degrees of latitude?</>,
-                                solution: <><ScrollMath math="4.5(60)=270" display /><BoxedMath math="270\text{ nautical miles}" /></>,
+                                solution: <><ScrollMath math="4.5(60)=270\quad" display /><BoxedMath math="270\text{ nautical miles}" /></>,
                             },
                         ]}
                     />
@@ -453,6 +508,90 @@ export default function TrigFuncs() {
                                     <BoxedMath math="P=24+8\sqrt{3}" />
                                 </>,
                             },
+                            {
+                                prompt: <>A right triangle has legs of length 5 and 12. Find the hypotenuse and both acute angles.</>,
+                                solution: <>
+                                    <ScrollMath math="c=\sqrt{5^2+12^2}=\sqrt{169}=13" display />
+                                    <ScrollMath math="\theta=\tan^{-1}\left(\frac{5}{12}\right)\approx22.62^\circ" display />
+                                    <ScrollMath math="90^\circ-22.62^\circ=67.38^\circ" display />
+                                    <BoxedMath math="c=13,\quad22.62^\circ,\quad67.38^\circ" />
+                                </>,
+                            },
+                            {
+                                prompt: <>A right triangle has legs of length 8 and 15. Find the hypotenuse and both acute angles.</>,
+                                solution: <>
+                                    <ScrollMath math="c=\sqrt{8^2+15^2}=\sqrt{289}=17" display />
+                                    <ScrollMath math="\theta=\tan^{-1}\left(\frac{8}{15}\right)\approx28.07^\circ" display />
+                                    <ScrollMath math="90^\circ-28.07^\circ=61.93^\circ" display />
+                                    <BoxedMath math="c=17,\quad28.07^\circ,\quad61.93^\circ" />
+                                </>,
+                            },
+                            {
+                                prompt: <>
+                                    <p>
+                                        Find <InlineMath math="x" />, the hypotenuse, and both acute angles
+                                        of the following right triangle.
+                                    </p>
+
+                                    <div className="text-center my-3">
+                                        <svg viewBox="0 0 320 230" style={{ width: "100%", maxWidth: "320px" }}>
+                                            <polygon
+                                                points="55,180 55,45 245,180"
+                                                fill="rgba(13, 110, 253, 0.08)"
+                                                stroke="currentColor"
+                                                strokeWidth="2"
+                                            />
+                                            <path d="M55 160 L75 160 L75 180" fill="none" stroke="currentColor" strokeWidth="1.5" />
+                                            <text x="38" y="115" textAnchor="end" fontSize="15" fill="currentColor">7</text>
+                                            <text x="150" y="202" textAnchor="middle" fontSize="15" fill="currentColor">10</text>
+                                            <text x="165" y="100" textAnchor="middle" fontSize="15" fill="currentColor">x</text>
+                                            <text x="70" y="65" fontSize="14" fill="currentColor">θ</text>
+                                            <text x="218" y="165" fontSize="14" fill="currentColor">θ</text>
+                                        </svg>
+                                    </div>
+                                </>,
+                                solution: <>
+                                    <ScrollMath math="x^2=7^2+10^2" display />
+                                    <ScrollMath math="x^2=149" display />
+                                    <ScrollMath math="x=\sqrt{149}\approx12.21" display />
+                                    <ScrollMath math="\theta=\tan^{-1}\left(\frac{10}{7}\right)\approx55.01^\circ" display />
+                                    <ScrollMath math="\theta=90^\circ-55.01^\circ=34.99^\circ" display />
+                                    <BoxedMath math="x\approx12.21,\quad\theta\approx55.01^\circ,\quad\theta\approx34.99^\circ" />
+                                </>,
+                            },
+                            {
+                                prompt: <>
+                                    <p>
+                                        Find <InlineMath math="x" />, the hypotenuse, and both acute angles
+                                        of the following right triangle.
+                                    </p>
+
+                                    <div className="text-center my-3">
+                                        <svg viewBox="0 0 320 230" style={{ width: "100%", maxWidth: "320px" }}>
+                                            <polygon
+                                                points="55,180 55,45 245,180"
+                                                fill="rgba(13, 110, 253, 0.08)"
+                                                stroke="currentColor"
+                                                strokeWidth="2"
+                                            />
+                                            <path d="M55 160 L75 160 L75 180" fill="none" stroke="currentColor" strokeWidth="1.5" />
+                                            <text x="38" y="115" textAnchor="end" fontSize="15" fill="currentColor">9</text>
+                                            <text x="150" y="202" textAnchor="middle" fontSize="15" fill="currentColor">x</text>
+                                            <text x="165" y="100" textAnchor="middle" fontSize="15" fill="currentColor">14</text>
+                                            <text x="70" y="65" fontSize="14" fill="currentColor">θ</text>
+                                            <text x="218" y="165" fontSize="14" fill="currentColor">θ</text>
+                                        </svg>
+                                    </div>
+                                </>,
+                                solution: <>
+                                    <ScrollMath math="x^2=14^2-9^2" display />
+                                    <ScrollMath math="x^2=115" display />
+                                    <ScrollMath math="x=\sqrt{115}\approx10.72" display />
+                                    <ScrollMath math="\theta=\tan^{-1}\left(\frac{14}{9}\right)\approx57.26^\circ" display />
+                                    <ScrollMath math="\theta=90^\circ-57.26^\circ=32.74^\circ" display />
+                                    <BoxedMath math="x\approx10.72,\quad\theta\approx57.26^\circ,\quad\theta\approx32.74^\circ" />
+                                </>,
+                            },
                         ]}
                     />
                 </section>
@@ -630,29 +769,227 @@ export default function TrigFuncs() {
                     <PracticeSection
                         id="trig-circular-functions-practice"
                         problems={[
+                            // 1. Coterminal angles in degrees
                             {
-                                prompt: <>Find a positive coterminal angle for <InlineMath math="-45^\circ" />.</>,
-                                solution: <><ScrollMath math="-45^\circ+360^\circ=315^\circ\quad" display /><BoxedMath math="315^\circ" /></>,
+                                prompt: <>
+                                    Which angle is NOT coterminal with the other three?
+                                    <br />
+                                    A. <InlineMath math="45^\circ" />
+                                    <br />
+                                    B. <InlineMath math="405^\circ" />
+                                    <br />
+                                    C. <InlineMath math="-315^\circ" />
+                                    <br />
+                                    D. <InlineMath math="135^\circ" />
+                                </>,
+                                solution: <>
+                                    <ScrollMath math="405^\circ-360^\circ=45^\circ" display />
+                                    <ScrollMath math="-315^\circ+360^\circ=45^\circ" display />
+                                    <BoxedMath math="\text{D. }135^\circ" />
+                                </>,
                             },
+
+                            // 2. Coterminal angles in radians
                             {
-                                prompt: <>A point on the terminal side is <InlineMath math="(3,4)" />. Find <InlineMath math="r" />, sine, and cosine.</>,
-                                solution: <><ScrollMath math="r=\sqrt{3^2+4^2}=5" display /><ScrollMath math="\sin\theta=\frac45,\quad\cos\theta=\frac35" display /><BoxedMath math="\displaystyle r=5,\ \sin\theta=\frac45,\ \cos\theta=\frac35" /></>,
+                                prompt: <>
+                                    Which angle is NOT coterminal with the other three?
+                                    <br />
+                                    A. <InlineMath math="\frac{\pi}{3}" />
+                                    <br />
+                                    B. <InlineMath math="\frac{7\pi}{3}" />
+                                    <br />
+                                    C. <InlineMath math="-\frac{5\pi}{3}" />
+                                    <br />
+                                    D. <InlineMath math="\frac{4\pi}{3}" />
+                                </>,
+                                solution: <>
+                                    <ScrollMath math="\frac{7\pi}{3}-2\pi=\frac{\pi}{3}" display />
+                                    <ScrollMath math="-\frac{5\pi}{3}+2\pi=\frac{\pi}{3}" display />
+                                    <BoxedMath math="\text{D. }\frac{4\pi}{3}" />
+                                </>,
                             },
+
+                            // 3. Six trig functions using a point in a quadrant
                             {
-                                prompt: <>Find the reference angle of <InlineMath math="150^\circ" />.</>,
-                                solution: <><ScrollMath math="180^\circ-150^\circ=30^\circ\quad" display /><BoxedMath math="30^\circ" /></>,
+                                prompt: <>
+                                    Point <InlineMath math="P(-5,12)" /> lies on the terminal side
+                                    of angle <InlineMath math="\theta" /> in Quadrant II.
+                                    Find all six trigonometric functions of <InlineMath math="\theta" />.
+                                </>,
+                                solution: <>
+                                    <ScrollMath math="r=\sqrt{(-5)^2+12^2}=13" display />
+                                    <ScrollMath math="\sin\theta=\frac{12}{13},\quad\cos\theta=-\frac{5}{13}" display />
+                                    <ScrollMath math="\tan\theta=-\frac{12}{5}" display />
+                                    <ScrollMath math="\csc\theta=\frac{13}{12},\quad\sec\theta=-\frac{13}{5}" display />
+                                    <ScrollMath math="\cot\theta=-\frac{5}{12}" display />
+                                    <BoxedMath math="r=13" />
+                                </>,
                             },
+
+                            // 4. Six trig functions with undefined values
                             {
-                                prompt: <>Evaluate <InlineMath math="\sin(210^\circ)" /> exactly.</>,
-                                solution: <><ScrollMath math="\sin(210^\circ)=-\sin(30^\circ)\quad" display /><BoxedMath math="\displaystyle -\frac12" /></>,
+                                prompt: <>
+                                    Point <InlineMath math="P(0,-6)" /> lies on the terminal side
+                                    of angle <InlineMath math="\theta" />. Evaluate all six
+                                    trigonometric functions. If a function is undefined, write
+                                    "undefined."
+                                </>,
+                                solution: <>
+                                    <ScrollMath math="r=\sqrt{0^2+(-6)^2}=6" display />
+                                    <ScrollMath math="\sin\theta=\frac{-6}{6}=-1" display />
+                                    <ScrollMath math="\cos\theta=\frac{0}{6}=0" display />
+                                    <ScrollMath math="\tan\theta=\frac{-6}{0}=\text{undefined}" display />
+                                    <ScrollMath math="\csc\theta=-1" display />
+                                    <ScrollMath math="\sec\theta=\text{undefined}" display />
+                                    <ScrollMath math="\cot\theta=\frac{0}{-6}=0" display />
+                                    <BoxedMath math="\sin=-1,\ \cos=0,\ \tan=\text{undefined}" />
+                                </>,
                             },
+
+                            // 5. Signs by quadrant
                             {
-                                prompt: <>Find the coordinates on the unit circle at <InlineMath math="270^\circ" />.</>,
-                                solution: <><BoxedMath math="(0,-1)" /></>,
+                                prompt: <>
+                                    State whether each function is positive (+) or negative (-)
+                                    when <InlineMath math="\frac{\pi}{2}<t<\pi" />:
+                                    <br />
+                                    A. <InlineMath math="\sin t" />
+                                    <br />
+                                    B. <InlineMath math="\cos t" />
+                                    <br />
+                                    C. <InlineMath math="\tan t" />
+                                </>,
+                                solution: <>
+                                    <p>
+                                        The interval is in Quadrant II. Sine is positive,
+                                        while cosine and tangent are negative.
+                                    </p>
+                                    <BoxedMath math="\sin t:+,\quad\cos t:-,\quad\tan t:-" />
+                                </>,
                             },
+
+                            // 6. Exact values without a calculator
                             {
-                                prompt: <>What is the period of <InlineMath math="f(x)=\cos x" />?</>,
-                                solution: <><BoxedMath math="2\pi" /></>,
+                                prompt: <>
+                                    Evaluate the following exactly without using a calculator:
+                                    <br />
+                                    A. <InlineMath math="\sin(240^\circ)" />
+                                    <br />
+                                    B. <InlineMath math="\cos(315^\circ)" />
+                                    <br />
+                                    C. <InlineMath math="\tan(150^\circ)" />
+                                </>,
+                                solution: <>
+                                    <ScrollMath math="\sin(240^\circ)=-\sin(60^\circ)=-\frac{\sqrt{3}}{2}" display />
+                                    <ScrollMath math="\cos(315^\circ)=\cos(45^\circ)=\frac{\sqrt{2}}{2}" display />
+                                    <ScrollMath math="\tan(150^\circ)=-\tan(30^\circ)=-\frac{\sqrt{3}}{3}" display />
+                                    <BoxedMath math="-\frac{\sqrt{3}}{2},\quad\frac{\sqrt{2}}{2},\quad-\frac{\sqrt{3}}{3}" />
+                                </>,
+                            },
+
+                            // 7. Calculator evaluations
+                            {
+                                prompt: <>
+                                    Use a calculator to evaluate the following. Round each answer
+                                    to four decimal places:
+                                    <br />
+                                    A. <InlineMath math="\sin(38^\circ)" />
+                                    <br />
+                                    B. <InlineMath math="\cos(2.4)" /> (radians)
+                                    <br />
+                                    C. <InlineMath math="\tan(125^\circ)" />
+                                </>,
+                                solution: <>
+                                    <ScrollMath math="\sin(38^\circ)\approx0.6157" display />
+                                    <ScrollMath math="\cos(2.4)\approx-0.7374" display />
+                                    <ScrollMath math="\tan(125^\circ)\approx-1.4281" display />
+                                    <BoxedMath math="0.6157,\quad-0.7374,\quad-1.4281" />
+                                </>,
+                            },
+
+                            // 8. Period of a trigonometric function
+                            {
+                                prompt: <>
+                                    The function <InlineMath math="f(t)=3\sin(4t)" /> has a
+                                    period of <InlineMath math="\frac{2\pi}{4}" />.
+                                    Evaluate <InlineMath math="f\left(\frac{9\pi}{8}\right)" />
+                                    using the periodicity of the function.
+                                </>,
+                                solution: <>
+                                    <ScrollMath math="T=\frac{2\pi}{4}=\frac{\pi}{2}" display />
+                                    <ScrollMath math="\frac{9\pi}{8}-\frac{3\pi}{2}=-\frac{3\pi}{8}" display />
+                                    <ScrollMath math="f\left(\frac{9\pi}{8}\right)=3\sin\left(\frac{9\pi}{8}\right)" display />
+                                    <ScrollMath math="=3\sin\left(\frac{5\pi}{8}\right)" display />
+                                    <BoxedMath math="\approx2.7716" />
+                                </>,
+                            },
+
+                            // 9. Harmonic motion
+                            {
+                                prompt: <>
+                                    An object moves up and down in simple harmonic motion. Its
+                                    displacement from equilibrium is modeled by
+                                    <InlineMath math="d(t)=6\cos\left(\frac{\pi}{4}t\right)" />,
+                                    where displacement is measured in centimeters and time in
+                                    seconds.
+                                    <br />
+                                    A. Find the amplitude.
+                                    <br />
+                                    B. Find the period.
+                                    <br />
+                                    C. Find the displacement after 2 seconds.
+                                </>,
+                                solution: <>
+                                    <ScrollMath math="A=6" display />
+                                    <ScrollMath math="T=\frac{2\pi}{\frac{\pi}{4}}=8" display />
+                                    <ScrollMath math="d(2)=6\cos\left(\frac{\pi}{2}\right)=0" display />
+                                    <BoxedMath math="A=6\text{ cm},\quad T=8\text{ s},\quad d(2)=0\text{ cm}" />
+                                </>,
+                            },
+
+                            // 10. Identifying a point on a terminal side
+                            {
+                                prompt: <>
+                                    Which point could lie on the terminal side of an angle
+                                    <InlineMath math="\theta=150^\circ" />?
+                                    <br />
+                                    A. <InlineMath math="(\sqrt{3},1)" />
+                                    <br />
+                                    B. <InlineMath math="(-\sqrt{3},1)" />
+                                    <br />
+                                    C. <InlineMath math="(-1,-\sqrt{3})" />
+                                    <br />
+                                    D. <InlineMath math="(1,-\sqrt{3})" />
+                                </>,
+                                solution: <>
+                                    <p>
+                                        An angle of 150° lies in Quadrant II, so x must be
+                                        negative and y must be positive. Its reference angle
+                                        is 30°, giving the ratio
+                                        <InlineMath math="\left| \frac{y}{x}\right|=\frac{1}{\sqrt{3}}" />.
+                                    </p>
+                                    <BoxedMath math="\text{B. }(-\sqrt{3},1)" />
+                                </>,
+                            },
+
+                            // 11. Using a reference triangle with a calculator
+                            {
+                                prompt: <>
+                                    An angle <InlineMath math="\theta" /> is in Quadrant III and
+                                    has a reference angle of <InlineMath math="35^\circ" />.
+                                    Use a calculator and the reference triangle ratios to find
+                                    <InlineMath math="\sin\theta" />, <InlineMath math="\cos\theta" />,
+                                    and <InlineMath math="\tan\theta" />. Round to four decimal places.
+                                </>,
+                                solution: <>
+                                    <p>
+                                        In Quadrant III, sine and cosine are negative, while
+                                        tangent is positive.
+                                    </p>
+                                    <ScrollMath math="\sin\theta=-\sin(35^\circ)\approx-0.5736" display />
+                                    <ScrollMath math="\cos\theta=-\cos(35^\circ)\approx-0.8192" display />
+                                    <ScrollMath math="\tan\theta=\tan(35^\circ)\approx0.7002" display />
+                                    <BoxedMath math="-0.5736,\quad-0.8192,\quad0.7002" />
+                                </>,
                             },
                         ]}
                     />
@@ -1021,8 +1358,8 @@ export default function TrigFuncs() {
                             <li><strong>Asymptotes:</strong> find where the function is undefined and approaches infinity or negative infinity.</li>
                         </ul>
                         <p>For example, for tangent:</p>
-                        <ScrollMath math="\tan x=0\quad\text{when}\quad x=k\pi" display />
-                        <ScrollMath math="\text{Vertical asymptotes: }x=\frac{\pi}{2}+k\pi" display />
+                        <ScrollMath math="\tan x=0\quad\text{when}\quad x=k\pi" /><br/>
+                        <ScrollMath math="\text{Vertical asymptotes: }x=\frac{\pi}{2}+k\pi" />
                     </div>
 
                     <PracticeSection
@@ -1279,24 +1616,18 @@ export default function TrigFuncs() {
                     <div id="section7-2" className="mx-5">
                         <h3>Simple Harmonic Motion</h3>
                         <p>
-                            Simple harmonic motion describes repeated back-and-forth
-                            movement around an equilibrium position. It can be modeled
-                            using sine and cosine functions.
+                            A point moving on a number line is in simple harmonic motion if its directed distance <InlineMath math="d" /> from the origin is given by either
                         </p>
-                        <BoxedMath math="d(t)=A\cos(\omega t+\phi)+D" />
+                        <BoxedMath math="d = a\cdot\sin(\omega\\t) \text{ or } d = a\cdot\cos(\omega\\t)" />
                         <ul>
                             <li><InlineMath math="A" /> is the amplitude, or maximum displacement from equilibrium.</li>
                             <li><InlineMath math="\omega" /> is the angular frequency.</li>
-                            <li><InlineMath math="\phi" /> is the phase shift.</li>
                             <li><InlineMath math="D" /> is the equilibrium position.</li>
                         </ul>
-                        <p>The period is related to angular frequency by:</p>
-                        <BoxedMath math="\displaystyle T=\frac{2\pi}{|\omega|}" />
                         <p>
-                            For example, a spring moving 5 centimeters above and below
-                            equilibrium with a period of 4 seconds can be modeled by:
+                            where <InlineMath math="a" /> and <InlineMath math="\omega" /> are real numbers and <InlineMath math="\omega > 0" />.
+                            The motion has frequency, <InlineMath math="\displaystyle \frac{\omega}{2\pi}" /> which is the number of oscillations per unit of time.
                         </p>
-                        <ScrollMath math="d(t)=5\cos\left(\frac{\pi}{2}t\right)" display />
                     </div>
 
                     <PracticeSection
@@ -1315,8 +1646,34 @@ export default function TrigFuncs() {
                                 solution: <><ScrollMath math="\tan(30^\circ)=\frac{50}{x}" display /><ScrollMath math="x=\frac{50}{\tan(30^\circ)}=50\sqrt3" display /><BoxedMath math="50\sqrt3\text{ ft}" /></>,
                             },
                             {
-                                prompt: <>A simple harmonic motion model has amplitude 8 and period 6 seconds. Find its angular frequency.</>,
-                                solution: <><ScrollMath math="\omega=\frac{2\pi}{6}=\frac{\pi}{3}\quad" display /><BoxedMath math="\frac{\pi}{3}" /></>,
+                                prompt: <>
+                                    A mass on a spring oscillates back and forth and completes
+                                    one cycle in 0.5 seconds. Its maximum displacement is 3 cm.
+                                    Write an equation that models this motion.
+                                </>,
+                                solution: <>
+                                    <p>Use the harmonic motion model:</p>
+                                    <ScrollMath math="d=a\sin(\omega t)" display />
+                                    <p>The amplitude is 3 and the period is 0.5 seconds.</p>
+                                    <ScrollMath math="T=\frac{2\pi}{\omega}" display />
+                                    <ScrollMath math="0.5=\frac{2\pi}{\omega}\quad\Rightarrow\quad\omega=4\pi" display />
+                                    <BoxedMath math="d=3\sin(4\pi t)" />
+                                </>,
+                            },
+                            {
+                                prompt: <>
+                                    A point on the tip of a tuning fork vibrates in simple
+                                    harmonic motion. Find an equation that models its motion
+                                    if the tuning fork has a frequency of 528 vibrations per second
+                                    and a maximum displacement of 0.001 cm.
+                                </>,
+                                solution: <>
+                                    <p>The frequency is 528 cycles per second.</p>
+                                    <ScrollMath math="f=\frac{\omega}{2\pi}" display />
+                                    <ScrollMath math="528=\frac{\omega}{2\pi}\quad\Rightarrow\quad\omega=1056\pi" display />
+                                    <p>The amplitude is 0.001 cm.</p>
+                                    <BoxedMath math="d=0.001\sin(1056\pi t)" />
+                                </>,
                             },
                             {
                                 prompt: <>A motion model is <InlineMath math="d(t)=3\sin(2t)" />. Find its amplitude and period.</>,
