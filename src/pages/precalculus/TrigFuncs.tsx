@@ -1149,15 +1149,7 @@ export default function TrigFuncs() {
                                     {/* Separate branches */}
                                     <Plot.OfX
                                         y={Math.tan}
-                                        domain={[-Math.PI, -Math.PI / 2 - 0.05]}
-                                    />
-                                    <Plot.OfX
-                                        y={Math.tan}
-                                        domain={[-Math.PI / 2 + 0.05, Math.PI / 2 - 0.05]}
-                                    />
-                                    <Plot.OfX
-                                        y={Math.tan}
-                                        domain={[Math.PI / 2 + 0.05, Math.PI]}
+                                        domain={[-2*Math.PI, 2*Math.PI]}
                                     />
 
                                     {/* Vertical asymptotes */}
