@@ -5,6 +5,7 @@ import Prerequisite from "../pages/precalculus/Prereq";
 import FuncsAndGraphs from "../pages/precalculus/FuncsAndGraphs";
 import PolyPowRatFuncs from "../pages/precalculus/PolyPowRatFuncs";
 import ExpoLogisticLogFuncs from "../pages/precalculus/ExpoLogisticLogFuncs";
+import TrigFuncs from "../pages/precalculus/TrigFuncs";
 
 // every index has a connected page referenced from `src/pages/TOPIC/SECTION`
 export const SECTIONS: Section[] = [
@@ -12,4 +13,5 @@ export const SECTIONS: Section[] = [
     { label: "funcs_and_graphs", name: "Functions & Graphs", content: FuncsAndGraphs },
     { label: "polyPowRats", name: "Polynomial, Power, and Rational Functions", content: PolyPowRatFuncs },
     { label: "expoLogiLogs", name: "Exponential, Logistic, and Logarithmic Functions", content: ExpoLogisticLogFuncs },
+    { label: "trigFuncs", name: "Trigonometric Functions", content: TrigFuncs },
 ];
