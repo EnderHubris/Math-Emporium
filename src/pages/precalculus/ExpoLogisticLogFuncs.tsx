@@ -1072,7 +1072,7 @@ export default function ExpoLogisticLogFuncs() {
                         <p><strong>Step 3:</strong> Use the quotient rule.</p>
 
                         <div className="text-center my-3">
-                            <BoxedMath math="{\log\left(\frac{x^2y}{z}\right)}" />
+                            <BoxedMath className="pt-3" math="{\log\left(\frac{x^2y}{z}\right)}" />
                         </div>
                     </div>
 

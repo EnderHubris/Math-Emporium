@@ -178,7 +178,7 @@ export default function PolyPowRatFuncs() {
                         <div className="row g-3 my-3">
                             <div className="col-md-4">
                                 <h5>Positive Correlation</h5>
-                                <Mafs viewBox={{ x: [-4, 4], y: [-4, 4] }} pan={false} >
+                                <Mafs viewBox={{ x: [-4, 4], y: [-4, 4] }} pan={false} preserveAspectRatio={false} >
                                     <Coordinates.Cartesian />
                                     <Plot.OfX y={(x) => x} />
                                 </Mafs>
@@ -189,7 +189,7 @@ export default function PolyPowRatFuncs() {
 
                             <div className="col-md-4">
                                 <h5>Negative Correlation</h5>
-                                <Mafs viewBox={{ x: [-4, 4], y: [-4, 4] }} pan={false} >
+                                <Mafs viewBox={{ x: [-4, 4], y: [-4, 4] }} pan={false} preserveAspectRatio={false} >
                                     <Coordinates.Cartesian />
                                     <Plot.OfX y={(x) => -x} />
                                 </Mafs>
@@ -200,7 +200,7 @@ export default function PolyPowRatFuncs() {
 
                             <div className="col-md-4">
                                 <h5>No Linear Correlation</h5>
-                                <Mafs viewBox={{ x: [-4, 4], y: [-4, 4] }} pan={false} >
+                                <Mafs viewBox={{ x: [-4, 4], y: [-4, 4] }} pan={false} preserveAspectRatio={false} >
                                     <Coordinates.Cartesian />
                                     <Plot.Parametric xy={(t) => [t, Math.sin(t * 2)]} t={[-4, 4]} />
                                 </Mafs>
@@ -299,7 +299,7 @@ export default function PolyPowRatFuncs() {
                         </p>
 
                         <div className="text-center my-3">
-                            <Mafs viewBox={{ x: [-1, 7], y: [0, 12] }} pan={false} >
+                            <Mafs viewBox={{ x: [-1, 7], y: [0, 12] }} pan={false} preserveAspectRatio={false} >
                                 <Coordinates.Cartesian />
                                 <Plot.OfX y={(x) => 2 * (x - 3) ** 2 + 4} />
                                 <Point x={3} y={4} />
@@ -320,7 +320,7 @@ export default function PolyPowRatFuncs() {
                         </p>
 
                         <div className="text-center my-3">
-                            <Mafs viewBox={{ x: [-6, 2], y: [-8, 7] }} pan={false} >
+                            <Mafs viewBox={{ x: [-6, 2], y: [-8, 7] }} pan={false} preserveAspectRatio={false} >
                                 <Coordinates.Cartesian />
                                 <Plot.OfX y={(x) => -1 * ((x + 2) ** 2) + 5} />
                                 <Point x={-2} y={5} />
@@ -365,7 +365,7 @@ export default function PolyPowRatFuncs() {
                         </p>
 
                         <div className="text-center my-3">
-                            <Mafs viewBox={{ x: [-1, 7], y: [0, 12] }} pan={false} >
+                            <Mafs viewBox={{ x: [-1, 7], y: [0, 12] }} pan={false} preserveAspectRatio={false} >
                                 <Coordinates.Cartesian />
                                 <Plot.OfX y={(x) => 2 * (x - 3) ** 2 + 4} />
                                 <Line.Segment point1={[3, -10]} point2={[3, 30]} color="#eb4325" weight={2} />
@@ -461,7 +461,7 @@ export default function PolyPowRatFuncs() {
                     </div>
 
                     <div className="text-center my-3">
-                        <Mafs viewBox={{ x: [-1, 5], y: [-7, 5] }} pan={false}>
+                        <Mafs viewBox={{ x: [-1, 5], y: [-7, 5] }} pan={false} preserveAspectRatio={false} >
                             <Coordinates.Cartesian />
                             <Plot.OfX y={(x) => 2 * x ** 2 - 8 * x + 3} />
                             <Point x={2} y={-5} />
@@ -561,7 +561,7 @@ export default function PolyPowRatFuncs() {
                         </p>
 
                         <div className="text-center my-3">
-                            <Mafs viewBox={{ x: [0, 3.5], y: [0, 13] }} pan={false} >
+                            <Mafs viewBox={{ x: [0, 3.5], y: [0, 13] }} pan={false} preserveAspectRatio={false} >
                                 <Coordinates.Cartesian />
                                 <Plot.OfX y={(t) => -4.9 * t ** 2 + 14 * t + 2} />
                                 <Point color="#dc3728" x={1.43} y={12} />
@@ -755,7 +755,7 @@ export default function PolyPowRatFuncs() {
                         <div className="row g-3 my-3">
                             <div className="col-md-6">
                                 <h5>Quadratic</h5>
-                                <Mafs viewBox={{ x: [-3, 3], y: [-1, 9] }} pan={false}>
+                                <Mafs viewBox={{ x: [-3, 3], y: [-1, 9] }} pan={false} preserveAspectRatio={false} >
                                     <Coordinates.Cartesian />
                                     <Plot.OfX y={(x) => x ** 2} />
                                 </Mafs>
@@ -763,7 +763,7 @@ export default function PolyPowRatFuncs() {
                             </div>
                             <div className="col-md-6">
                                 <h5>Quartic</h5>
-                                <Mafs viewBox={{ x: [-2, 2], y: [-1, 9] }} pan={false}>
+                                <Mafs viewBox={{ x: [-2, 2], y: [-1, 9] }} pan={false} preserveAspectRatio={false} >
                                     <Coordinates.Cartesian />
                                     <Plot.OfX y={(x) => x ** 4} />
                                 </Mafs>
@@ -791,7 +791,7 @@ export default function PolyPowRatFuncs() {
                         <div className="row g-3 my-3">
                             <div className="col-md-6">
                                 <h5>Cubic</h5>
-                                <Mafs viewBox={{ x: [-2, 2], y: [-8, 8] }} pan={false}>
+                                <Mafs viewBox={{ x: [-2, 2], y: [-8, 8] }} pan={false} preserveAspectRatio={false} >
                                     <Coordinates.Cartesian />
                                     <Plot.OfX y={(x) => x ** 3} />
                                 </Mafs>
@@ -799,7 +799,7 @@ export default function PolyPowRatFuncs() {
                             </div>
                             <div className="col-md-6">
                                 <h5>Quintic</h5>
-                                <Mafs viewBox={{ x: [-2, 2], y: [-8, 8] }} pan={false}>
+                                <Mafs viewBox={{ x: [-2, 2], y: [-8, 8] }} pan={false} preserveAspectRatio={false} >
                                     <Coordinates.Cartesian />
                                     <Plot.OfX y={(x) => x ** 5} />
                                 </Mafs>
@@ -830,7 +830,7 @@ export default function PolyPowRatFuncs() {
                         <div className="row g-3 my-3">
                             <div className="col-md-6">
                                 <h5>Negative Even Exponent</h5>
-                                <Mafs viewBox={{ x: [-4, 4], y: [-1, 5] }} pan={false}>
+                                <Mafs viewBox={{ x: [-4, 4], y: [-1, 5] }} pan={false} preserveAspectRatio={false} >
                                     <Coordinates.Cartesian />
                                     <Plot.OfX y={(x) => 1 / (x ** 2)} />
                                 </Mafs>
@@ -838,7 +838,7 @@ export default function PolyPowRatFuncs() {
                             </div>
                             <div className="col-md-6">
                                 <h5>Negative Odd Exponent</h5>
-                                <Mafs viewBox={{ x: [-4, 4], y: [-5, 5] }} pan={false}>
+                                <Mafs viewBox={{ x: [-4, 4], y: [-5, 5] }} pan={false} preserveAspectRatio={false} >
                                     <Coordinates.Cartesian />
                                     <Plot.OfX y={(x) => 1 / x} />
                                 </Mafs>
@@ -878,7 +878,7 @@ export default function PolyPowRatFuncs() {
                         </div>
 
                         <div className="text-center my-3">
-                            <Mafs viewBox={{ x: [-1, 9], y: [-1, 4] }} pan={false}>
+                            <Mafs viewBox={{ x: [-1, 9], y: [-1, 4] }} pan={false} preserveAspectRatio={false} >
                                 <Coordinates.Cartesian />
                                 <Plot.OfX y={(x) => Math.sqrt(x)} />
                             </Mafs>
@@ -1221,7 +1221,7 @@ export default function PolyPowRatFuncs() {
                             it must cross the x-axis somewhere in that interval.
                         </p>
 
-                        <Mafs height={260} viewBox={{ x: [-1, 3], y: [-4, 8] }} pan={false}>
+                        <Mafs height={260} viewBox={{ x: [-1, 3], y: [-4, 8] }} pan={false} preserveAspectRatio={false} >
                             <Coordinates.Cartesian />
                             <Plot.OfX y={(x) => x ** 3 - x - 1} color="#c025eb" />
                             <Point x={1} y={-1} color="#eb4325" />
@@ -1295,7 +1295,7 @@ export default function PolyPowRatFuncs() {
                             <InlineMath math="f(x)=x^4" />
                         </div>
 
-                        <Mafs height={220} viewBox={{ x: [-2, 2], y: [-1, 9] }} pan={false}>
+                        <Mafs height={220} viewBox={{ x: [-5, 5], y: [-1, 9] }} pan={false} preserveAspectRatio={false} >
                             <Coordinates.Cartesian />
                             <Plot.OfX y={(x) => x ** 4} />
                         </Mafs>
@@ -1310,7 +1310,7 @@ export default function PolyPowRatFuncs() {
                             <InlineMath math="f(x)=-x^4" />
                         </div>
 
-                        <Mafs height={220} viewBox={{ x: [-2, 2], y: [-9, 1] }} pan={false}>
+                        <Mafs height={220} viewBox={{ x: [-5, 5], y: [-9, 1] }} pan={false} preserveAspectRatio={false} >
                             <Coordinates.Cartesian />
                             <Plot.OfX y={(x) => -(x ** 4)} />
                         </Mafs>
@@ -1326,7 +1326,7 @@ export default function PolyPowRatFuncs() {
                             <InlineMath math="f(x)=x^3" />
                         </div>
 
-                        <Mafs height={220} viewBox={{ x: [-2, 2], y: [-8, 8] }} pan={false}>
+                        <Mafs height={220} viewBox={{ x: [-5, 5], y: [-8, 8] }} pan={false} preserveAspectRatio={false} >
                             <Coordinates.Cartesian />
                             <Plot.OfX y={(x) => x ** 3} />
                         </Mafs>
@@ -1342,7 +1342,7 @@ export default function PolyPowRatFuncs() {
                             <InlineMath math="f(x)=-x^3" />
                         </div>
 
-                        <Mafs height={220} viewBox={{ x: [-2, 2], y: [-8, 8] }} pan={false}>
+                        <Mafs height={220} viewBox={{ x: [-5, 5], y: [-8, 8] }} pan={false} preserveAspectRatio={false} >
                             <Coordinates.Cartesian />
                             <Plot.OfX y={(x) => -(x ** 3)} />
                         </Mafs>
@@ -1448,7 +1448,7 @@ export default function PolyPowRatFuncs() {
                             and 3 units up compared to <InlineMath math="f(x)" />.
                         </p>
 
-                        <Mafs height={260} viewBox={{ x: [-4, 6], y: [-8, 12] }} pan={false}>
+                        <Mafs height={260} viewBox={{ x: [-4, 6], y: [-8, 8] }} pan={false} preserveAspectRatio={false} >
                             <Coordinates.Cartesian />
                             <Plot.OfX y={(x) => x ** 3} color="#c025eb" />
                             <Plot.OfX y={(x) => (x - 2) ** 3 + 3} color="#eb4325" />
@@ -1573,12 +1573,12 @@ export default function PolyPowRatFuncs() {
                                 <tbody>
                                     <tr>
                                         <td className="px-3"></td>
-                                        <td className="px-3 border-bottom border-dark">
+                                        <td className="px-3" style={{ borderBottom: "1px solid var(--bs-body-color)" }}>
                                             <InlineMath math="x+3" />
                                         </td>
                                     </tr>
                                     <tr>
-                                        <td className="px-3 border-end border-dark">
+                                        <td className="px-3" style={{ borderRight: "1px solid var(--bs-body-color)" }}>
                                             <InlineMath math="x+2" />
                                         </td>
                                         <td className="px-3">
@@ -1593,7 +1593,7 @@ export default function PolyPowRatFuncs() {
                                     </tr>
                                     <tr>
                                         <td className="px-3"></td>
-                                        <td className="px-3 border-top border-dark">
+                                        <td className="px-3" style={{ borderTop: "1px solid var(--bs-body-color)" }}>
                                             <InlineMath math="3x+6" />
                                         </td>
                                     </tr>
@@ -1605,7 +1605,7 @@ export default function PolyPowRatFuncs() {
                                     </tr>
                                     <tr>
                                         <td className="px-3"></td>
-                                        <td className="px-3 border-top border-dark">
+                                        <td className="px-3" style={{ borderTop: "1px solid var(--bs-body-color)" }}>
                                             <InlineMath math="0" />
                                         </td>
                                     </tr>
@@ -1643,14 +1643,14 @@ export default function PolyPowRatFuncs() {
                             <table className="table table-bordered text-center align-middle">
                                 <tbody>
                                     <tr>
-                                        <th style={{ "borderBottom": "3px solid #111", "borderRight": "3px solid #111" }}>2</th>
+                                        <th style={{ "borderBottom": "3px solid var(--bs-body-color)", "borderRight": "3px solid var(--bs-body-color)" }}>2</th>
                                         <td>1</td><td>-4</td><td>1</td><td>6</td>
                                     </tr>
                                     <tr>
                                         <td></td>
                                         <td></td><td>2</td><td>-4</td><td>-6</td>
                                     </tr>
-                                    <tr style={{ "borderTop": "3px solid #111" }}>
+                                    <tr style={{ "borderTop": "3px solid var(--bs-body-color)" }}>
                                         <th></th>
                                         <td>1</td><td>-2</td><td>-3</td><td>0</td>
                                     </tr>
@@ -1940,7 +1940,7 @@ export default function PolyPowRatFuncs() {
                             <table className="table table-bordered text-center align-middle">
                                 <tbody>
                                     <tr>
-                                        <th style={{ "borderBottom": "3px solid #111", "borderRight": "3px solid #111" }} >4</th>
+                                        <th style={{ "borderBottom": "3px solid var(--bs-body-color)", "borderRight": "3px solid var(--bs-body-color)" }} >4</th>
                                         <td>1</td>
                                         <td>-2</td>
                                         <td>-5</td>
@@ -1953,7 +1953,7 @@ export default function PolyPowRatFuncs() {
                                         <td>8</td>
                                         <td>12</td>
                                     </tr>
-                                    <tr style={{ "borderTop": "3px solid #111", }}>
+                                    <tr style={{ "borderTop": "3px solid var(--bs-body-color)", }}>
                                         <th></th>
                                         <td>1</td>
                                         <td>2</td>
@@ -1976,7 +1976,7 @@ export default function PolyPowRatFuncs() {
                             <table className="table table-bordered text-center align-middle">
                                 <tbody>
                                     <tr>
-                                        <th style={{ "borderBottom": "3px solid #111", "borderRight": "3px solid #111" }} >-3</th>
+                                        <th style={{ "borderBottom": "3px solid var(--bs-body-color)", "borderRight": "3px solid var(--bs-body-color)" }} >-3</th>
                                         <td>1</td>
                                         <td>-2</td>
                                         <td>-5</td>
@@ -1989,7 +1989,7 @@ export default function PolyPowRatFuncs() {
                                         <td>15</td>
                                         <td>-30</td>
                                     </tr>
-                                    <tr style={{ "borderTop": "3px solid #111", }}>
+                                    <tr style={{ "borderTop": "3px solid var(--bs-body-color)", }}>
                                         <th></th>
                                         <td>1</td>
                                         <td>-5</td>
@@ -2352,7 +2352,7 @@ export default function PolyPowRatFuncs() {
 
                         <h4>Graph</h4>
 
-                        <Mafs height={300} viewBox={{ x: [-5, 6], y: [-5, 5] }} pan={false}>
+                        <Mafs height={300} viewBox={{ x: [-5, 6], y: [-5, 5] }} pan={false} preserveAspectRatio={false} >
                             <Coordinates.Cartesian />
                             <Plot.OfX
                                 y={(x) => (x - 1) / (x - 2)}

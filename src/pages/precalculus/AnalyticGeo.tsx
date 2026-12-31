@@ -501,7 +501,7 @@ export default function AnalyticGeo() {
                             endpoints.
                         </p>
 
-                        <ScrollMath math="\begin{aligned}h&=\frac{-4+4}{2}=0\\\\k&=\frac{2+2}{2}=2\end{aligned}" display />
+                        <ScrollMath math="\begin{aligned}h&=\frac{-4+4}{2}=0\\\\k&=\frac{2+2}{2}=2\end{aligned}" display /><br/>
 
                         <ScrollMath math="(h,k)=(0,2)" display />
 
@@ -524,7 +524,7 @@ export default function AnalyticGeo() {
 
                         <p><strong>Step 3: Substitute.</strong></p>
 
-                        <ScrollMath math="\begin{aligned}\frac{(x-0)^2}{4^2}+\frac{(y-2)^2}{3^2}&=1\\\\\frac{x^2}{16}+\frac{(y-2)^2}{9}&=1\end{aligned}" display />
+                        <ScrollMath math="\begin{aligned}\frac{(x-0)^2}{4^2}+\frac{(y-2)^2}{3^2}&=1\\\\\frac{x^2}{16}+\frac{(y-2)^2}{9}&=1\end{aligned}" display /><br/>
 
                         <BoxedMath math="\displaystyle \frac{x^2}{16}+\frac{(y-2)^2}{9}=1" style={{ display: 'inline-block', paddingTop: '14px' }} />
                     </div>
@@ -555,15 +555,15 @@ export default function AnalyticGeo() {
 
                         <p><strong>Step 2: Identify a and b.</strong></p>
 
-                        <ScrollMath math="a^2=9,\qquad b^2=4" display />
+                        <ScrollMath math="a^2=9,\qquad b^2=4" display /><br/>
 
-                        <ScrollMath math="a=3,\qquad b=2" display />
+                        <ScrollMath math="a=3,\qquad b=2" display /><br/>
 
                         <p><strong>Step 3: Find the center and vertices.</strong></p>
 
-                        <ScrollMath math="\text{Center}=(0,0)" display />
+                        <ScrollMath math="\text{Center}=(0,0)" display /><br/>
 
-                        <ScrollMath math="\text{Vertices}=(0,\pm3)" display />
+                        <ScrollMath math="\text{Vertices}=(0,\pm3)" display /><br/>
 
                         <p><strong>Step 4: Find the co-vertices.</strong></p>
 
@@ -571,9 +571,9 @@ export default function AnalyticGeo() {
 
                         <p><strong>Step 5: Find the foci.</strong></p>
 
-                        <ScrollMath math="\begin{aligned}c^2&=a^2-b^2\\\\&=9-4\\\\c&=\sqrt5\end{aligned}" display />
+                        <ScrollMath math="\begin{aligned}c^2&=a^2-b^2\\\\&=9-4\\\\c&=\sqrt5\end{aligned}" display /><br/>
 
-                        <ScrollMath math="\text{Foci}=(0,\pm\sqrt5)" display />
+                        <ScrollMath math="\text{Foci}=(0,\pm\sqrt5)" display /><br/>
 
                         <BoxedMath math="\begin{aligned}\text{Center}&=(0,0)\\\\ \text{Vertices}&=(0,\pm3)\\\\ \text{Co-vertices}&=(\pm2,0)\\\\ \text{Foci}&=(0,\pm\sqrt5)\end{aligned}" />
                     </div>
@@ -858,19 +858,19 @@ export default function AnalyticGeo() {
 
                         <p><strong>Step 2: Find the center and vertices.</strong></p>
 
-                        <ScrollMath math="C=(1,-2)" display />
+                        <ScrollMath math="C=(1,-2)" display /><br/>
 
-                        <ScrollMath math="\begin{aligned}(h\pm a,k)&=(1\pm3,-2)\\\\&=(-2,-2),(4,-2)\end{aligned}" display />
+                        <ScrollMath math="\begin{aligned}(h\pm a,k)&=(1\pm3,-2)\\\\&=(-2,-2),(4,-2)\end{aligned}" display /><br/>
 
                         <p><strong>Step 3: Find the foci.</strong></p>
 
-                        <ScrollMath math="\begin{aligned}c^2&=a^2+b^2\\\\&=9+16\\\\c&=5\end{aligned}" display />
+                        <ScrollMath math="\begin{aligned}c^2&=a^2+b^2\\\\&=9+16\\\\c&=5\end{aligned}" display /><br/>
 
-                        <ScrollMath math="F=(1\pm5,-2)" display />
+                        <ScrollMath math="F=(1\pm5,-2)" display /><br/>
 
                         <p><strong>Step 4: Find the asymptotes.</strong></p>
 
-                        <ScrollMath math="\begin{aligned}y-k&=\pm\frac{b}{a}(x-h)\\\\y+2&=\pm\frac{4}{3}(x-1)\end{aligned}" display />
+                        <ScrollMath math="\begin{aligned}y-k&=\pm\frac{b}{a}(x-h)\\\\y+2&=\pm\frac{4}{3}(x-1)\end{aligned}" display /><br/>
 
                         <ScrollMath className="boxed-math" math="\begin{aligned} \text{Center} &= (1,-2) \\ \text{Vertices} &= (-2,-2),(4,-2) \\ \text{Foci} &= (-4,-2),(6,-2) \\ \text{Asymptotes} &= y+2=\pm\frac{4}{3}(x-1) \end{aligned}" />
                     </div>
@@ -900,9 +900,9 @@ export default function AnalyticGeo() {
 
                         <p><strong>Step 2: Find a and c.</strong></p>
 
-                        <ScrollMath math="a=5-2=3" display />
+                        <ScrollMath math="a=5-2=3" display /><br/>
 
-                        <ScrollMath math="c=7-2=5" display />
+                        <ScrollMath math="c=7-2=5" display /><br/>
 
                         <p><strong>Step 3: Find b.</strong></p>
 
@@ -910,7 +910,7 @@ export default function AnalyticGeo() {
 
                         <p><strong>Step 4: Substitute into standard form.</strong></p>
 
-                        <ScrollMath math="\frac{(x-2)^2}{9}-\frac{(y+1)^2}{16}=1" display />
+                        <ScrollMath math="\frac{(x-2)^2}{9}-\frac{(y+1)^2}{16}=1" display /><br/>
 
                         <ScrollMath className="boxed-math" math="\frac{(x-2)^2}{9}-\frac{(y+1)^2}{16}=1" display />
                     </div>

@@ -140,17 +140,17 @@ export default function AnalyticTrigFuncs() {
                             in Quadrant II, find the other five trigonometric functions.
                         </p>
 
-                        <ScrollMath math="\cos^2 x = 1-\sin^2 x" display />
-                        <ScrollMath math="\cos^2 x = 1-\left(\frac{3}{5}\right)^2 = \frac{16}{25}" display />
-                        <ScrollMath math="\cos x = -\frac{4}{5}" display />
+                        <ScrollMath math="\cos^2 x = 1-\sin^2 x" display /><br />
+                        <ScrollMath math="\cos^2 x = 1-\left(\frac{3}{5}\right)^2 = \frac{16}{25}" display /><br />
+                        <ScrollMath math="\cos x = -\frac{4}{5}" display /><br />
 
                         <p>
                             Cosine is negative in Quadrant II. We can now use
                             the reciprocal and quotient identities.
                         </p>
 
-                        <ScrollMath math="\tan x = \frac{3/5}{-4/5}=-\frac{3}{4}" display />
-                        <ScrollMath math="\csc x=\frac{5}{3},\qquad \sec x=-\frac{5}{4},\qquad \cot x=-\frac{4}{3}" display />
+                        <ScrollMath math="\tan x = \frac{3/5}{-4/5}=-\frac{3}{4}" display /><br />
+                        <ScrollMath math="\csc x=\frac{5}{3},\qquad \sec x=-\frac{5}{4},\qquad \cot x=-\frac{4}{3}" display /><br />
                     </div>
 
                     <div id="section1-2" className="mx-5 mt-4">
@@ -163,9 +163,17 @@ export default function AnalyticTrigFuncs() {
                             trigonometric expressions.
                         </p>
 
-                        <ScrollMath math="\sin^2 x+\cos^2 x=1" display />
-                        <ScrollMath math="1+\tan^2 x=\sec^2 x" display />
-                        <ScrollMath math="1+\cot^2 x=\csc^2 x" display />
+                        <ul>
+                            <li>
+                                <ScrollMath math="\sin^2 x+\cos^2 x=1" display /><br />
+                            </li>
+                            <li>
+                                <ScrollMath math="1+\tan^2 x=\sec^2 x" display /><br />
+                            </li>
+                            <li>
+                                <ScrollMath math="1+\cot^2 x=\csc^2 x" display /><br />
+                            </li>
+                        </ul>
 
                         <p>
                             The first identity is the most commonly used.
@@ -173,14 +181,20 @@ export default function AnalyticTrigFuncs() {
                             or cosine.
                         </p>
 
-                        <ScrollMath math="\sin^2 x=1-\cos^2 x" display />
-                        <ScrollMath math="\cos^2 x=1-\sin^2 x" display />
+                        <ul>
+                            <li>
+                                <ScrollMath math="\sin^2 x=1-\cos^2 x" display /><br />
+                            </li>
+                            <li>
+                                <ScrollMath math="\cos^2 x=1-\sin^2 x" display /><br />
+                            </li>
+                        </ul>
 
                         <p>
                             <strong>Example:</strong> Simplify the expression <InlineMath math="1-\sin^2 x" />.
                         </p>
 
-                        <ScrollMath math="1-\sin^2 x=\cos^2 x" display />
+                        <ScrollMath math="1-\sin^2 x=\cos^2 x" display /><br />
                     </div>
 
                     <div id="section1-3" className="mx-5 mt-4">
@@ -192,12 +206,31 @@ export default function AnalyticTrigFuncs() {
                             are complementary when their sum is <InlineMath math="\displaystyle \frac{\pi}{2}" /> or 90°.
                         </p>
 
-                        <ScrollMath math="\sin\left(\frac{\pi}{2}-x\right)=\cos x" display />
-                        <ScrollMath math="\cos\left(\frac{\pi}{2}-x\right)=\sin x" display />
-                        <ScrollMath math="\tan\left(\frac{\pi}{2}-x\right)=\cot x" display />
-                        <ScrollMath math="\cot\left(\frac{\pi}{2}-x\right)=\tan x" display />
-                        <ScrollMath math="\sec\left(\frac{\pi}{2}-x\right)=\csc x" display />
-                        <ScrollMath math="\csc\left(\frac{\pi}{2}-x\right)=\sec x" display />
+                        <ul>
+                            <li>
+                                <ScrollMath math="\sin\left(\frac{\pi}{2}-x\right)=\cos x" display /><br />
+                            </li>
+
+                            <li>
+                                <ScrollMath math="\cos\left(\frac{\pi}{2}-x\right)=\sin x" display /><br />
+                            </li>
+                            
+                            <li>
+                                <ScrollMath math="\tan\left(\frac{\pi}{2}-x\right)=\cot x" display /><br />
+                            </li>
+                            
+                            <li>
+                                <ScrollMath math="\cot\left(\frac{\pi}{2}-x\right)=\tan x" display /><br />
+                            </li>
+                            
+                            <li>
+                                <ScrollMath math="\sec\left(\frac{\pi}{2}-x\right)=\csc x" display /><br />
+                            </li>
+                            
+                            <li>
+                                <ScrollMath math="\csc\left(\frac{\pi}{2}-x\right)=\sec x" display /><br />
+                            </li>
+                        </ul>
 
                         <p>
                             For example, the sine of an angle is equal to
@@ -835,18 +868,18 @@ export default function AnalyticTrigFuncs() {
                             and <InlineMath math="b=10" />. Find the possible
                             triangles.</p>
 
-                        <ScrollMath math="\frac{\sin B}{10}=\frac{\sin30^\circ}{7}" display />
-                        <ScrollMath math="\sin B=\frac{10\sin30^\circ}{7}=\frac{5}{7}" display />
-                        <ScrollMath math="B_1=\sin^{-1}\left(\frac{5}{7}\right)\approx45.58^\circ" display />
-                        <ScrollMath math="B_2=180^\circ-45.58^\circ\approx134.42^\circ" display />
+                        <ScrollMath math="\frac{\sin B}{10}=\frac{\sin30^\circ}{7}" display /><br />
+                        <ScrollMath math="\sin B=\frac{10\sin30^\circ}{7}=\frac{5}{7}" display /><br />
+                        <ScrollMath math="B_1=\sin^{-1}\left(\frac{5}{7}\right)\approx45.58^\circ" display /><br />
+                        <ScrollMath math="B_2=180^\circ-45.58^\circ\approx134.42^\circ" display /><br />
 
                         <p>
                             Both angles are possible because each leaves
                             a positive angle for <InlineMath math="C" />.
                         </p>
 
-                        <ScrollMath math="C_1=180^\circ-30^\circ-45.58^\circ\approx104.42^\circ" display />
-                        <ScrollMath math="C_2=180^\circ-30^\circ-134.42^\circ\approx15.58^\circ" display />
+                        <ScrollMath math="C_1=180^\circ-30^\circ-45.58^\circ\approx104.42^\circ" display /><br />
+                        <ScrollMath math="C_2=180^\circ-30^\circ-134.42^\circ\approx15.58^\circ" display /><br />
 
                         <p>
                             Therefore, there are two possible triangles.
@@ -859,18 +892,18 @@ export default function AnalyticTrigFuncs() {
                             {
                                 prompt: <>In a triangle, <InlineMath math="A=40^\circ" />, <InlineMath math="B=65^\circ" />, and <InlineMath math="a=12" />. Find angle <InlineMath math="C" /> and side <InlineMath math="b" />.</>,
                                 solution: <>
-                                    <ScrollMath math="C=180^\circ-40^\circ-65^\circ=75^\circ" display />
-                                    <ScrollMath math="\frac{12}{\sin40^\circ}=\frac{b}{\sin65^\circ}" display />
-                                    <ScrollMath math="b=\frac{12\sin65^\circ}{\sin40^\circ}" display />
+                                    <ScrollMath math="C=180^\circ-40^\circ-65^\circ=75^\circ" display /><br />
+                                    <ScrollMath math="\frac{12}{\sin40^\circ}=\frac{b}{\sin65^\circ}" display /><br />
+                                    <ScrollMath math="b=\frac{12\sin65^\circ}{\sin40^\circ}" display /><br />
                                     <BoxedMath math="C=75^\circ,\qquad b\approx16.92" />
                                 </>,
                             },
                             {
                                 prompt: <>In a triangle, <InlineMath math="A=50^\circ" />, <InlineMath math="a=8" />, and <InlineMath math="b=10" />. Determine whether there are zero, one, or two possible triangles.</>,
                                 solution: <>
-                                    <ScrollMath math="\sin B=\frac{10\sin50^\circ}{8}\approx0.9576" display />
-                                    <ScrollMath math="B_1\approx73.25^\circ" display />
-                                    <ScrollMath math="B_2\approx106.75^\circ" display />
+                                    <ScrollMath math="\sin B=\frac{10\sin50^\circ}{8}\approx0.9576" display /><br />
+                                    <ScrollMath math="B_1\approx73.25^\circ" display /><br />
+                                    <ScrollMath math="B_2\approx106.75^\circ" display /><br />
                                     <p>Both angles leave a positive angle for C.</p>
                                     <BoxedMath math="\text{Two possible triangles}" />
                                 </>,
@@ -886,17 +919,17 @@ export default function AnalyticTrigFuncs() {
                             {
                                 prompt: <>Given <InlineMath math="A=30^\circ" />, <InlineMath math="a=10" />, and <InlineMath math="b=12" />, find the possible values of angle <InlineMath math="B" />.</>,
                                 solution: <>
-                                    <ScrollMath math="\sin B=\frac{12\sin30^\circ}{10}=0.6" display />
-                                    <ScrollMath math="B_1=\sin^{-1}(0.6)\approx36.87^\circ" display />
-                                    <ScrollMath math="B_2=180^\circ-36.87^\circ\approx143.13^\circ" display />
+                                    <ScrollMath math="\sin B=\frac{12\sin30^\circ}{10}=0.6" display /><br />
+                                    <ScrollMath math="B_1=\sin^{-1}(0.6)\approx36.87^\circ" display /><br />
+                                    <ScrollMath math="B_2=180^\circ-36.87^\circ\approx143.13^\circ" display /><br />
                                     <BoxedMath math="B\approx36.87^\circ\text{ or }143.13^\circ" />
                                 </>,
                             },
                             {
                                 prompt: <>A triangle has <InlineMath math="A=45^\circ" />, <InlineMath math="C=70^\circ" />, and <InlineMath math="c=15" />. Find side <InlineMath math="a" />.</>,
                                 solution: <>
-                                    <ScrollMath math="\frac{a}{\sin45^\circ}=\frac{15}{\sin70^\circ}" display />
-                                    <ScrollMath math="a=\frac{15\sin45^\circ}{\sin70^\circ}" display />
+                                    <ScrollMath math="\frac{a}{\sin45^\circ}=\frac{15}{\sin70^\circ}" display /><br />
+                                    <ScrollMath math="a=\frac{15\sin45^\circ}{\sin70^\circ}" display /><br />
                                     <BoxedMath math="a\approx11.28" />
                                 </>,
                             },
@@ -917,9 +950,9 @@ export default function AnalyticTrigFuncs() {
                             (SSS) or two sides and their included angle (SAS).
                         </p>
 
-                        <ScrollMath math="a^2=b^2+c^2-2bc\cos A" display />
-                        <ScrollMath math="b^2=a^2+c^2-2ac\cos B" display />
-                        <ScrollMath math="c^2=a^2+b^2-2ab\cos C" display />
+                        <ScrollMath math="a^2=b^2+c^2-2bc\cos A" display /><br />
+                        <ScrollMath math="b^2=a^2+c^2-2ac\cos B" display /><br />
+                        <ScrollMath math="c^2=a^2+b^2-2ab\cos C" display /><br />
 
                         <p>
                             Notice that the angle in each formula is
@@ -930,9 +963,9 @@ export default function AnalyticTrigFuncs() {
                             <strong>Example:</strong> Find side <InlineMath math="c" /> if <InlineMath math="a=7" />, <InlineMath math="b=10" />, and <InlineMath math="C=60^\circ" />.
                         </p>
 
-                        <ScrollMath math="c^2=7^2+10^2-2(7)(10)\cos60^\circ" display />
-                        <ScrollMath math="c^2=49+100-140\left(\frac{1}{2}\right)" display />
-                        <ScrollMath math="c^2=79 = " display />
+                        <ScrollMath math="c^2=7^2+10^2-2(7)(10)\cos60^\circ" display /><br />
+                        <ScrollMath math="c^2=49+100-140\left(\frac{1}{2}\right)" display /><br />
+                        <ScrollMath math="c^2=79 = " display /><br />
                         <BoxedMath math="c=\sqrt{79}\approx8.89" />
                     </div>
 
@@ -955,8 +988,8 @@ export default function AnalyticTrigFuncs() {
                         <p><strong>Example:</strong> Find the area of a triangle
                             with sides 8 and 12 and an included angle of 30°.</p>
 
-                        <ScrollMath math="\Delta=\frac{1}{2}(8)(12)\sin30^\circ" display />
-                        <ScrollMath math="\Delta=48\left(\frac{1}{2}\right) = " display />
+                        <ScrollMath math="\Delta=\frac{1}{2}(8)(12)\sin30^\circ" display /><br />
+                        <ScrollMath math="\Delta=48\left(\frac{1}{2}\right) = " display /><br />
                         <BoxedMath math="24" />
                     </div>
 
@@ -982,9 +1015,9 @@ export default function AnalyticTrigFuncs() {
                         <p><strong>Example:</strong> Find the area of a triangle
                             with side lengths 5, 6, and 7.</p>
 
-                        <ScrollMath math="s=\frac{5+6+7}{2}=9" display />
-                        <ScrollMath math="\Delta=\sqrt{9(9-5)(9-6)(9-7)}" display />
-                        <ScrollMath math="\Delta=\sqrt{9(4)(3)(2)}" display />
+                        <ScrollMath math="s=\frac{5+6+7}{2}=9" display /><br />
+                        <ScrollMath math="\Delta=\sqrt{9(9-5)(9-6)(9-7)}" display /><br />
+                        <ScrollMath math="\Delta=\sqrt{9(4)(3)(2)}" display /><br />
                         <BoxedMath math="\Delta=6\sqrt{6}\approx14.70" />
                     </div>
 
@@ -1008,16 +1041,16 @@ export default function AnalyticTrigFuncs() {
                             For example:
                         </p>
 
-                        <ScrollMath math="a^2=b^2+c^2-2bc\cos A" display />
-                        <ScrollMath math="\cos A=\frac{b^2+c^2-a^2}{2bc}" display />
-                        <ScrollMath math="A=\cos^{-1}\left(\frac{b^2+c^2-a^2}{2bc}\right)" display />
+                        <ScrollMath math="a^2=b^2+c^2-2bc\cos A" display /><br />
+                        <ScrollMath math="\cos A=\frac{b^2+c^2-a^2}{2bc}" display /><br />
+                        <ScrollMath math="A=\cos^{-1}\left(\frac{b^2+c^2-a^2}{2bc}\right)" display /><br />
 
                         <p><strong>Example:</strong> Find angle <InlineMath math="A" /> if
                             the sides of a triangle are <InlineMath math="a=7" />,
                             <InlineMath math="b=10" />, and <InlineMath math="c=12" />.</p>
 
-                        <ScrollMath math="\cos A=\frac{10^2+12^2-7^2}{2(10)(12)}" display />
-                        <ScrollMath math="\cos A=\frac{195}{240}=\frac{13}{16}" display />
+                        <ScrollMath math="\cos A=\frac{10^2+12^2-7^2}{2(10)(12)}" display /><br />
+                        <ScrollMath math="\cos A=\frac{195}{240}=\frac{13}{16}" display /><br />
                         <BoxedMath math="\displaystyle A=\cos^{-1}\left(\frac{13}{16}\right)\approx35.66^\circ" />
 
                         <p>
@@ -1033,33 +1066,33 @@ export default function AnalyticTrigFuncs() {
                             {
                                 prompt: <>Find side <InlineMath math="c" /> if <InlineMath math="a=9" />, <InlineMath math="b=12" />, and <InlineMath math="C=60^\circ" />.</>,
                                 solution: <>
-                                    <ScrollMath math="c^2=9^2+12^2-2(9)(12)\cos60^\circ" display />
-                                    <ScrollMath math="c^2=81+144-108=117" display />
+                                    <ScrollMath math="c^2=9^2+12^2-2(9)(12)\cos60^\circ" display /><br />
+                                    <ScrollMath math="c^2=81+144-108=117" display /><br />
                                     <BoxedMath math="\displaystyle c=3\sqrt{13}\approx10.82" />
                                 </>,
                             },
                             {
                                 prompt: <>Find angle <InlineMath math="C" /> if <InlineMath math="a=5" />, <InlineMath math="b=7" />, and <InlineMath math="c=8" />.</>,
                                 solution: <>
-                                    <ScrollMath math="\cos C=\frac{5^2+7^2-8^2}{2(5)(7)}" display />
-                                    <ScrollMath math="\cos C=\frac{10}{70}=\frac{1}{7}" display />
+                                    <ScrollMath math="\cos C=\frac{5^2+7^2-8^2}{2(5)(7)}" display /><br />
+                                    <ScrollMath math="\cos C=\frac{10}{70}=\frac{1}{7}" display /><br />
                                     <BoxedMath math="\displaystyle C=\cos^{-1}\left(\frac{1}{7}\right)\approx81.79^\circ" />
                                 </>,
                             },
                             {
                                 prompt: <>Find the area of a triangle with sides 10 and 14 and an included angle of 30°.</>,
                                 solution: <>
-                                    <ScrollMath math="K=\frac{1}{2}(10)(14)\sin30^\circ" display />
-                                    <ScrollMath math="K=70\left(\frac{1}{2}\right) =" display />
+                                    <ScrollMath math="K=\frac{1}{2}(10)(14)\sin30^\circ" display /><br />
+                                    <ScrollMath math="K=70\left(\frac{1}{2}\right) =" display /><br />
                                     <BoxedMath math="35" />
                                 </>,
                             },
                             {
                                 prompt: <>Find the area of a triangle with side lengths 13, 14, and 15 using Heron's formula.</>,
                                 solution: <>
-                                    <ScrollMath math="s=\frac{13+14+15}{2}=21" display />
-                                    <ScrollMath math="K=\sqrt{21(21-13)(21-14)(21-15)}" display />
-                                    <ScrollMath math="K=\sqrt{21(8)(7)(6)} =" display />
+                                    <ScrollMath math="s=\frac{13+14+15}{2}=21" display /><br />
+                                    <ScrollMath math="K=\sqrt{21(21-13)(21-14)(21-15)}" display /><br />
+                                    <ScrollMath math="K=\sqrt{21(8)(7)(6)} =" display /><br />
                                     <BoxedMath math="84" />
                                 </>,
                             },
@@ -1067,17 +1100,17 @@ export default function AnalyticTrigFuncs() {
                                 prompt: <>A triangle has sides 6, 8, and 10. Find its largest angle.</>,
                                 solution: <>
                                     <p>The largest angle is opposite the longest side, 10.</p>
-                                    <ScrollMath math="\cos C=\frac{6^2+8^2-10^2}{2(6)(8)}" display />
-                                    <ScrollMath math="\cos C=\frac{0}{96}=0 \quad" display />
+                                    <ScrollMath math="\cos C=\frac{6^2+8^2-10^2}{2(6)(8)}" display /><br />
+                                    <ScrollMath math="\cos C=\frac{0}{96}=0 \quad" display /><br />
                                     <BoxedMath math="C=90^\circ" />
                                 </>,
                             },
                             {
                                 prompt: <>A triangle has sides 7, 10, and 12. Find all three angles to the nearest tenth of a degree.</>,
                                 solution: <>
-                                    <ScrollMath math="A=\cos^{-1}\left(\frac{10^2+12^2-7^2}{2(10)(12)}\right)\approx35.7^\circ" display />
-                                    <ScrollMath math="B=\cos^{-1}\left(\frac{7^2+12^2-10^2}{2(7)(12)}\right)\approx55.8^\circ" display />
-                                    <ScrollMath math="C=180^\circ-A-B\approx88.5^\circ" display />
+                                    <ScrollMath math="A=\cos^{-1}\left(\frac{10^2+12^2-7^2}{2(10)(12)}\right)\approx35.7^\circ" display /><br />
+                                    <ScrollMath math="B=\cos^{-1}\left(\frac{7^2+12^2-10^2}{2(7)(12)}\right)\approx55.8^\circ" display /><br />
+                                    <ScrollMath math="C=180^\circ-A-B\approx88.5^\circ" display /><br />
                                     <BoxedMath math="A\approx35.7^\circ,\quad B\approx55.8^\circ, C\approx88.5^\circ" />
                                 </>,
                             },
