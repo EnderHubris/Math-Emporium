@@ -2,7 +2,7 @@ import TableOfContents, { type TocItem } from "../../components/ToC";
 import PracticeSection from "../../components/PracticeSection";
 import ScrollMath from "../../components/tex/ScrollMath";
 import BoxedMath from "../../components/tex/BoxedMath";
-import { Coordinates, Mafs, Plot, Point, Line } from "mafs";
+import { Coordinates, Mafs, Plot, Point } from "mafs";
 import { InlineMath } from "react-katex";
 
 const TOC: TocItem[] = [
