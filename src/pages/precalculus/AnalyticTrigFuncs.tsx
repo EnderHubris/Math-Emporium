@@ -532,7 +532,7 @@ export default function AnalyticTrigFuncs() {
                         <h4>Overview of Law of Additivity</h4>
                         <div>
                             <ScrollMath math="f(u+v) = f(u) + f(v)" display />
-                            <div className="alert alert-light border d-inline-block">
+                            <div className="alert alert-light border d-inline-block mw-100 overflow-auto">
                                 <p>Keep note that this does not apply to: </p>
                                 <ScrollMath math="\tan(u \pm v) \quad \cos(u \pm v) \quad \sin(u \pm v)" display />
                                 <p>We will see these later.</p>

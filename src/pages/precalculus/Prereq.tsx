@@ -732,7 +732,7 @@ export default function Prerequisite() {
                             <BoxedMath math="x > 3" />
                         </div>
 
-                        <div className="alert alert-light border d-inline-block">
+                        <div className="alert alert-light border d-inline-block mw-100 overflow-auto">
                             <strong>Remember:</strong> When adding, subtracting, multiplying, or
                             dividing by a positive number, the inequality sign stays the same.
                         </div>
@@ -1250,7 +1250,7 @@ export default function Prerequisite() {
                                 <div>
                                     <strong>Step 3:</strong> Create two binomials by adding 4 to x in one group and subtracting 2 from x in the other.
 
-                                    <div className="scroll-math alert alert-light border d-inline-block">
+                                    <div className="scroll-math alert alert-light border d-inline-block mw-100 overflow-auto">
                                         <strong>Binomials</strong> are just expressions where we have two terms separated by +/- symbols i.e, <br/><br/> <InlineMath math="\displaystyle (x+1), (5-2x), \left(\frac{2}{7}x+9y\right)" />
                                     </div>
 
@@ -1343,7 +1343,7 @@ export default function Prerequisite() {
                                     </p>
 
                                     <div className="text-center my-3">
-                                        <div className="alert alert-light border d-inline-block">
+                                        <div className="alert alert-light border d-inline-block mw-100 overflow-auto">
                                             <strong>Notice:</strong> 7x = Outter + Inner, you used the outter terms a & c to compute 6.
                                             Therefor you have 7x = 6x + Inner, where Inner is z times x.
                                         </div>
@@ -1414,7 +1414,7 @@ export default function Prerequisite() {
                                     </p>
 
                                     <div className="text-center my-3">
-                                        <div className="alert alert-light border d-inline-block">
+                                        <div className="alert alert-light border d-inline-block mw-100 overflow-auto">
                                             <strong>Notice:</strong> 5x = Outter + Inner, you used the outter terms a & c to compute -6.
                                             Therefor you have 5x = 6x - Inner, where inner is z times x. Pay attention to the signs!
                                         </div>
@@ -1424,7 +1424,7 @@ export default function Prerequisite() {
                                     <div className="text-center my-3">
                                         <InlineMath math="(2x + z)(-x + 3)" />
 
-                                        <div className="alert alert-light border d-inline-block">
+                                        <div className="alert alert-light border d-inline-block mw-100 overflow-auto">
                                             <strong>Notice:</strong> Pay attention to the signs when choosing your binomials. The signs determine whether the terms multiply and add to the correct coefficients when you FOIL.
                                         </div>
                                     </div>
@@ -1554,7 +1554,7 @@ export default function Prerequisite() {
                                 <InlineMath math="x=-3\pm2" />
                                 <br />
 
-                                <div className="alert alert-light border d-inline-block">
+                                <div className="alert alert-light border d-inline-block mw-100 overflow-auto">
                                     <strong>Remember:</strong> A positive number always has both a positive and a negative square root i.e, <InlineMath math="x^2 = 9, x = \pm3" />.
                                 </div>
                             </div>
