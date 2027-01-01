@@ -1169,13 +1169,13 @@ export default function ExpoLogisticLogFuncs() {
                         <p>For exponential functions:</p>
 
                         <div className="text-center my-3">
-                            <ScrollMath math="b^u=b^v \implies u=v" display />
+                            <ScrollMath math="b^u=b^v \rightarrow u=v" display />
                         </div>
 
                         <p>For logarithmic functions:</p>
 
                         <div className="text-center my-3">
-                            <ScrollMath math="\log_b(u)=\log_b(v)\implies u=v" display />
+                            <ScrollMath math="\log_b(u)=\log_b(v)\rightarrow u=v" display />
                         </div>
 
                         <h4>Example</h4>

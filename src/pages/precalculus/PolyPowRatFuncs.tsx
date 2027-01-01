@@ -2121,7 +2121,7 @@ export default function PolyPowRatFuncs() {
                         <p>Set the numerator equal to zero:</p>
 
                         <div className="text-center my-3">
-                            <InlineMath math="x-2=0\implies x=2" />
+                            <InlineMath math="x-2=0\rightarrow x=2" />
                         </div>
 
                         <p>The x-intercept is:</p>
@@ -2160,7 +2160,7 @@ export default function PolyPowRatFuncs() {
                         </p>
 
                         <div className="text-center my-3">
-                            <InlineMath math="x+1=0\implies x=-1" />
+                            <InlineMath math="x+1=0\rightarrow x=-1" />
                         </div>
 
                         <p>Therefore, the vertical asymptote is:</p>
@@ -2985,7 +2985,7 @@ export default function PolyPowRatFuncs() {
                         </p>
 
                         <div className="text-center my-3">
-                            <InlineMath math="|x|&lt;a\implies -a&lt;x&lt;a" />
+                            <InlineMath math="|x|&lt;a\rightarrow -a&lt;x&lt;a" />
                         </div>
 
                         <p>For example:</p>
@@ -3004,7 +3004,7 @@ export default function PolyPowRatFuncs() {
                         </p>
 
                         <div className="text-center my-3">
-                            <ScrollMath math="|x|&gt;a\implies x&lt;-a\text{ or }x&gt;a" />
+                            <ScrollMath math="|x|&gt;a\rightarrow x&lt;-a\text{ or }x&gt;a" />
                         </div>
 
                         <p>For example:</p>

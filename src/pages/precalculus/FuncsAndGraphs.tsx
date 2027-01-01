@@ -1340,7 +1340,7 @@ export default function FuncsAndGraphs() {
                                 <li>
                                     Solve for <InlineMath math="y" />:
                                     <p className="text-center">
-                                        <ScrollMath math="x-3 = 2y \implies y=\frac{x-3}{2}" />
+                                        <ScrollMath math="x-3 = 2y \rightarrow y=\frac{x-3}{2}" />
                                     </p>
                                 </li>
                             </ol>

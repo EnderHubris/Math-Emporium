@@ -468,7 +468,7 @@ export default function TrigFuncs() {
                                 prompt: <>A 30-60-90 triangle has a hypotenuse of 14. Find the shortest leg and the longer leg.</>,
                                 solution: <>
                                     <ScrollMath math="x: x\sqrt{3}:2x=14" display />
-                                    <ScrollMath math="2x=14\implies x=7" display />
+                                    <ScrollMath math="2x=14\rightarrow x=7" display />
                                     <BoxedMath math="7,\quad 7\sqrt{3}" />
                                 </>,
                             },
@@ -1094,7 +1094,7 @@ export default function TrigFuncs() {
                             },
                             {
                                 prompt: <>Find the period of <InlineMath math="y=\sin(5x)" />.</>,
-                                solution: <><ScrollMath math="T=\frac{2\pi}{5} \implies" display /><BoxedMath math="\displaystyle \frac{2\pi}{5}" /></>,
+                                solution: <><ScrollMath math="T=\frac{2\pi}{5} \rightarrow" display /><BoxedMath math="\displaystyle \frac{2\pi}{5}" /></>,
                             },
                             {
                                 prompt: <>State the amplitude, period, and vertical shift of <InlineMath math="y=-2\sin(3x)+4" />.</>,

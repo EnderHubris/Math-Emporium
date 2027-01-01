@@ -47,7 +47,7 @@ export default function Prerequisite() {
                     
                     <ExpressionDisplay
                         title="Set-builder notation"
-                        expr={String.raw`x \leq 2 \implies \{ x : x \leq 2 \}`}
+                        expr={String.raw`x \leq 2 \rightarrow \{ x : x \leq 2 \}`}
                         description={`
                             Set-builder notation allows us to define a set of values following a desired rule or property.
                             In the proximate display we are defining the Set-builder notation for the following inequality
@@ -78,7 +78,7 @@ export default function Prerequisite() {
 
                     <ExpressionDisplay
                         title="Interval notation"
-                        expr={String.raw`x \leq 2 \implies ( -\infty, 2 ] \text{",  } -4 < y \leq 7 \implies (-4, 7]`}
+                        expr={String.raw`x \leq 2 \rightarrow ( -\infty, 2 ] \text{",  } -4 < y \leq 7 \rightarrow (-4, 7]`}
                         description={`
                             Interval notation is a simple way to derive a continuous range of desired numbers
                             along a number line. In this notation parentheses means "not-included" and brackets
@@ -116,7 +116,7 @@ export default function Prerequisite() {
 
                             {/* Scrolls sideways instead of overflowing on very narrow screens */}
                             <div className="overflow-x-auto mw-100 text-center">
-                                <InlineMath math="(-2, 3] \implies -2 < x \leq 3" />
+                                <InlineMath math="(-2, 3] \rightarrow -2 < x \leq 3" />
                             </div>
                         </div>
 
@@ -1208,7 +1208,7 @@ export default function Prerequisite() {
                             </p>
 
                             <div className="text-center my-3">
-                                <ScrollMath math="ab=0\implies a=0\text{ or }b=0" />
+                                <ScrollMath math="ab=0\rightarrow a=0\text{ or }b=0" />
                             </div>
 
                             <h5>Steps for Factoring</h5>
@@ -1359,7 +1359,7 @@ export default function Prerequisite() {
                                     </p>
 
                                     <div className="text-center my-3">
-                                        <ScrollMath math="7 = 6 + z \implies 7-6 = z \implies (2x + 1)(x + 3)" />
+                                        <ScrollMath math="7 = 6 + z \rightarrow 7-6 = z \rightarrow (2x + 1)(x + 3)" />
                                     </div>
 
                                     <p>
@@ -1434,7 +1434,7 @@ export default function Prerequisite() {
                                     </p>
 
                                     <div className="text-center my-3">
-                                        <ScrollMath math="5 = 6 - z \implies z = 1" /><br/>
+                                        <ScrollMath math="5 = 6 - z \rightarrow z = 1" /><br/>
                                         <InlineMath math="(2x + 1)(-x + 3)" />
                                     </div>
 
@@ -1807,7 +1807,7 @@ export default function Prerequisite() {
                             <div className="text-center my-3">
                                 <InlineMath math="\displaystyle \sqrt{-3} = \sqrt{-1} \cdot \sqrt{3} = i\sqrt{3}" /><br /><br />
                                 <ScrollMath math="\displaystyle x = \frac{-1\pm\sqrt{-3}}{2} = \frac{-1}{2} \pm \frac{\sqrt{3}}{2}i" /><br /><br />
-                                <ScrollMath math="\displaystyle \frac{-1}{2} \pm \frac{\sqrt{3}}{2}i \implies \text{ 2 Complex Solutions}" /><br /><br />
+                                <ScrollMath math="\displaystyle \frac{-1}{2} \pm \frac{\sqrt{3}}{2}i \rightarrow \text{ 2 Complex Solutions}" /><br /><br />
                             </div>
                         </div>
 
@@ -1844,7 +1844,7 @@ export default function Prerequisite() {
                                 },
                                 {
                                     prompt: <>Solve using complex numbers: <InlineMath math="x^2+4=0" /></>,
-                                    solution: <ScrollMath math="x^2=-4\implies x=\pm 2i" />,
+                                    solution: <ScrollMath math="x^2=-4\rightarrow x=\pm 2i" />,
                                 },
                                 {
                                     prompt: <>Solve using the quadratic formula: <InlineMath math="x^2-2x+5=0" /></>,
