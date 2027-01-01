@@ -673,7 +673,7 @@ export default function SystemsAndMatrices() {
                             the coefficients into a matrix and use <strong>row operations</strong> to simplify the system.
                         </p>
 
-                        <div className="alert alert-light border">
+                        <div className="alert alert-light border d-inline-block">
                             <p>
                                 The notation for representing a specific row in a matrix is <ScrollMath math="R_n" /> where <ScrollMath math="n \in \mathbb{N} \text{ and } n > 0" /> this is
                                 because row indexing starts at 1.

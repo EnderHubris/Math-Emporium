@@ -485,7 +485,7 @@ export default function PolyPowRatFuncs() {
                             this motion can be modeled with a quadratic function.
                         </p>
 
-                        <div className="alert alert-light border">
+                        <div className="alert alert-light border d-inline-block">
                             <p>
                                 The height <InlineMath math="s" /> and vertical velocity <InlineMath math="v" /> of an object in free-fall are given by
                             </p>
